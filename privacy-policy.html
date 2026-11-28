@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>プライバシーポリシー - 株暦</title>
+  <style>
+    :root {
+      --bg: #f6f8f6;
+      --card: #ffffff;
+      --text: #1b2420;
+      --muted: #52615a;
+      --accent: #1b5e3c;
+      --border: #dce5df;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1512;
+        --card: #17201b;
+        --text: #e8f0ec;
+        --muted: #9eb0a7;
+        --accent: #6ee7b7;
+        --border: #28362f;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px 16px 64px;
+      font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px 24px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 1.75rem;
+      color: var(--accent);
+    }
+    .meta {
+      margin: 0 0 28px;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+    h2 {
+      margin: 28px 0 10px;
+      font-size: 1.15rem;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 6px;
+    }
+    p, li { font-size: 0.96rem; }
+    ul { padding-left: 1.3rem; }
+    a { color: var(--accent); }
+    .note {
+      background: rgba(110, 231, 183, 0.12);
+      border-left: 3px solid var(--accent);
+      padding: 12px 14px;
+      border-radius: 8px;
+      font-size: 0.93rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>プライバシーポリシー</h1>
+    <p class="meta">アプリ名: 株暦（パッケージ名: <code>io.github.gashu.kabureki</code>）<br />最終更新日: 2026年11月28日</p>
+
+    <p class="note">
+      「株暦」（以下「本アプリ」）は、植物の成長記録を端末内で完結して管理することを基本設計としています。開発者がユーザーの個人情報や写真を独自サーバーへ収集することはありません。
+    </p>
+
+    <h2>1. 端末内に保存されるデータ</h2>
+    <p>本アプリで登録した株の情報（名前・種名・ラベル・購入情報・メモ）、写真、成長記録、植え替え記録、環境データ、画像特徴量などは、すべてユーザーの端末内（アプリ専用ストレージおよび Room データベース）に保存されます。</p>
+    <p>写真のラベル文字認識（ML Kit 日本語 OCR）、QR コード読み取り、見た目の照合（MediaPipe Image Embedder）はすべて端末内で処理され、画像が外部サーバーへ送信されることはありません。</p>
+
+    <h2>2. 外部通信が発生する機能（いずれも任意）</h2>
+    <p>本アプリがインターネット通信を行うのは、ユーザーが以下の機能を有効にした場合のみです。</p>
+    <ul>
+      <li>
+        <strong>屋外の天気取得（Open-Meteo）</strong><br />
+        設定で「屋外の天気を取得」をオンにした場合のみ、撮影時の端末のおおよその位置情報（緯度・経度を 0.1 度単位・約 11 km 四方に丸めた値）を <a href="https://open-meteo.com/" target="_blank" rel="noopener noreferrer">Open-Meteo</a> API へ送信し、気温・天気を取得します。精密な位置情報や写真は送信しません。
+      </li>
+      <li>
+        <strong>Google ドライブへのバックアップ（Google Drive API）</strong><br />
+        ユーザーが明示的に Google アカウントでログインし、ドライブ保存を有効にした場合のみ、写真の原本およびバックアップデータをユーザー自身の Google ドライブ内の「株暦」フォルダへ保存・復元します。本アプリが要求する権限は <code>https://www.googleapis.com/auth/drive.file</code> のみであり、本アプリ自身が作成したファイル以外へはアクセスしません。開発者がユーザーの Google ドライブの内容を閲覧・取得することはありません。
+      </li>
+    </ul>
+
+    <h2>3. 端末の権限とその利用目的</h2>
+    <ul>
+      <li><strong>カメラ（CAMERA）</strong>: 株の写真撮影および QR タグの読み取りに使用します。</li>
+      <li><strong>おおよその位置情報（ACCESS_COARSE_LOCATION 等）</strong>: 天気取得機能がオンのときに、0.1 度に丸めた地域情報を取得するためだけに使用します。Android 11 以前では Bluetooth スキャンのシステム要件としてのみ使用します。</li>
+      <li><strong>Bluetooth（BLUETOOTH_SCAN 等）</strong>: ユーザーが選択した SwitchBot 温湿度計の広告パケットから室温・湿度を直接読み取るために使用します。クラウドやアカウント連携は行いません。</li>
+      <li><strong>通知（POST_NOTIFICATIONS）</strong>: 水やり・お世話リマインダー機能がオンのときに端末内通知を表示するために使用します。</li>
+    </ul>
+
+    <h2>4. 共有機能について</h2>
+    <p>共有画面から作成した画像は、Android 標準の共有シートを通じてユーザーが選んだアプリへ渡されます。画像は本アプリ内で再生成されるため、元写真に含まれる位置情報（EXIF）は共有画像に引き継がれません。</p>
+
+    <h2>5. 広告・解析ツール</h2>
+    <p>本アプリには広告 SDK、アクセス解析ツール、クラッシュ自動収集ツールなどのトラッキング機能は組み込まれていません。</p>
+
+    <h2>6. データの削除方法</h2>
+    <ul>
+      <li><strong>端末内のデータ</strong>: 本アプリをアンインストールするか、端末のアプリ設定からストレージを消去することで完全に削除されます。</li>
+      <li><strong>Google ドライブのデータ</strong>: ユーザー自身の Google ドライブ内にある「株暦」フォルダを削除することで完全に削除できます。Google アカウントの連携解除は Google アカウントのセキュリティ設定からいつでも行えます。</li>
+    </ul>
+
+    <h2>7. お問い合わせ</h2>
+    <p>本プライバシーポリシーや本アプリに関するお問い合わせは、以下のサポートページまたは Google Play ストア掲載の開発者連絡先までご連絡ください。</p>
+    <p><a href="https://github.com/gashu/kabureki-site/issues" target="_blank" rel="noopener noreferrer">https://github.com/gashu/kabureki-site/issues</a></p>
+
+    <h2>8. ポリシーの変更</h2>
+    <p>本プライバシーポリシーは、機能追加や法令の変更等に応じて予告なく改定することがあります。重要な変更がある場合は本ページ上で告知します。</p>
+  </main>
+</body>
+</html>

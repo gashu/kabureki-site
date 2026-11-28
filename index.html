@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>株暦（Kabureki）- 塊根・多肉の成長記録アプリ</title>
+  <style>
+    :root {
+      --bg: #f6f8f6;
+      --card: #ffffff;
+      --text: #1b2420;
+      --muted: #52615a;
+      --accent: #1b5e3c;
+      --border: #dce5df;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1512;
+        --card: #17201b;
+        --text: #e8f0ec;
+        --muted: #9eb0a7;
+        --accent: #6ee7b7;
+        --border: #28362f;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 40px 16px;
+      font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+    }
+    main {
+      max-width: 640px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 36px 28px;
+      text-align: center;
+    }
+    img.icon {
+      width: 96px;
+      height: 96px;
+      border-radius: 22px;
+      margin-bottom: 16px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 1.8rem;
+      color: var(--accent);
+    }
+    p.lead {
+      margin: 0 0 24px;
+      color: var(--muted);
+      font-size: 0.98rem;
+    }
+    .links {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      max-width: 320px;
+      margin: 0 auto;
+    }
+    a.btn {
+      display: block;
+      padding: 12px 18px;
+      border-radius: 12px;
+      text-decoration: none;
+      font-weight: 600;
+      border: 1px solid var(--border);
+      color: var(--text);
+    }
+    a.btn.primary {
+      background: var(--accent);
+      color: #0b1912;
+      border-color: transparent;
+    }
+    @media (prefers-color-scheme: light) {
+      a.btn.primary { color: #ffffff; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <img class="icon" src="icon.png" alt="株暦アイコン" />
+    <h1>株暦（Kabureki）</h1>
+    <p class="lead">塊根植物・多肉を、一株ずつ写真と記録で追う Android 成長台帳アプリ</p>
+    <div class="links">
+      <a class="btn primary" href="privacy-policy.html">プライバシーポリシー</a>
+      <a class="btn" href="https://github.com/gashu/kabureki-site/issues" target="_blank" rel="noopener noreferrer">お問い合わせ・不具合報告</a>
+    </div>
+  </main>
+</body>
+</html>
