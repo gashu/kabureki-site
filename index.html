@@ -3,95 +3,367 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>株暦（Kabureki）- 塊根・多肉の成長記録アプリ</title>
-  <style>
-    :root {
-      --bg: #f6f8f6;
-      --card: #ffffff;
-      --text: #1b2420;
-      --muted: #52615a;
-      --accent: #1b5e3c;
-      --border: #dce5df;
-    }
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --bg: #0f1512;
-        --card: #17201b;
-        --text: #e8f0ec;
-        --muted: #9eb0a7;
-        --accent: #6ee7b7;
-        --border: #28362f;
-      }
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      padding: 40px 16px;
-      font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.75;
-    }
-    main {
-      max-width: 640px;
-      margin: 0 auto;
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 20px;
-      padding: 36px 28px;
-      text-align: center;
-    }
-    img.icon {
-      width: 96px;
-      height: 96px;
-      border-radius: 22px;
-      margin-bottom: 16px;
-    }
-    h1 {
-      margin: 0 0 8px;
-      font-size: 1.8rem;
-      color: var(--accent);
-    }
-    p.lead {
-      margin: 0 0 24px;
-      color: var(--muted);
-      font-size: 0.98rem;
-    }
-    .links {
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-      max-width: 320px;
-      margin: 0 auto;
-    }
-    a.btn {
-      display: block;
-      padding: 12px 18px;
-      border-radius: 12px;
-      text-decoration: none;
-      font-weight: 600;
-      border: 1px solid var(--border);
-      color: var(--text);
-    }
-    a.btn.primary {
-      background: var(--accent);
-      color: #0b1912;
-      border-color: transparent;
-    }
-    @media (prefers-color-scheme: light) {
-      a.btn.primary { color: #ffffff; }
-    }
-  </style>
+  <title>株暦（Kabureki）— 塊根・多肉を一株ずつ写真と記録で追う Android 成長台帳</title>
+  <meta name="description" content="コーデックス（塊根植物）や多肉植物を一株ずつ写真と記録で管理する Android 専用アプリ。前回の写真を重ねるカメラ撮影、鉢ラベル OCR・QR 自動判別、A4 実寸 QR タグによる寸法計測、12か月生育サイクル、SwitchBot BLE 環境ログまで端末内で完結。無料・広告なし・アカウント不要。" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="株暦（Kabureki）— 塊根・多肉の成長記録アプリ" />
+  <meta property="og:description" content="一株ずつ写真・鉢ラベル OCR・重ね撮り・寸法計測・生育サイクル・SwitchBot 環境ログを残せる Android 専用成長台帳。端末内完結・無料・広告なし。" />
+  <meta property="og:image" content="https://gashu.github.io/kabureki-site/assets/og-image.png" />
+  <meta property="og:url" content="https://gashu.github.io/kabureki-site/" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/png" href="icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <main>
-    <img class="icon" src="icon.png" alt="株暦アイコン" />
-    <h1>株暦（Kabureki）</h1>
-    <p class="lead">塊根植物・多肉を、一株ずつ写真と記録で追う Android 成長台帳アプリ</p>
-    <div class="links">
-      <a class="btn primary" href="privacy-policy.html">プライバシーポリシー</a>
-      <a class="btn" href="https://github.com/gashu/kabureki-site/issues" target="_blank" rel="noopener noreferrer">お問い合わせ・不具合報告</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top">
+        <img class="brand-icon" src="icon.png" alt="株暦アイコン" width="38" height="38" />
+        <span>
+          <span class="brand-name">株暦</span>
+          <span class="brand-sub">Kabureki</span>
+        </span>
+      </a>
+      <nav class="nav-links" aria-label="ページ内ナビゲーション">
+        <a href="#features">主な機能</a>
+        <a href="#guides">使い方ガイド</a>
+        <a href="#privacy" class="nav-hide-mobile">プライバシー</a>
+        <a href="#faq" class="nav-hide-mobile">FAQ</a>
+        <a href="privacy-policy.html">ポリシー</a>
+      </nav>
     </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="hero-kicker">Android 専用・塊根 / 多肉 成長台帳</span>
+          <h1>塊根・多肉を、一株ずつ。<br />写真と暦で追う成長台帳。</h1>
+          <p class="hero-lead">
+            同じ種でも、樹形も鉢のラベルも動きも個体ごとに違う。
+            「株暦（かぶれき）」は、前回の写真を重ねて撮るカメラ、鉢ラベルの端末内 OCR・QR 判別、A4 実寸 QR タグでの寸法計測、生育サイクルと環境ログまで、スマホの中で完結して残せる育成記録アプリです。
+          </p>
+          <ul class="hero-points">
+            <li>完全端末内処理（オフライン対応）</li>
+            <li>無料・広告なし・アカウント不要</li>
+            <li>Google ドライブ原本退避＆ZIP バックアップ</li>
+          </ul>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#features">アプリの機能を見る</a>
+            <a class="btn" href="#guides">使い方ガイド</a>
+          </div>
+          <p class="hero-note">対応環境: Android 8.0（API 26）以降 / Google Play 公開準備中</p>
+        </div>
+
+        <div class="hero-visual">
+          <figure class="phone-shot" data-lightbox="assets/list.webp" data-caption="保有株一覧 — タグ・ラベル・水やり経過日数で一株ずつ管理">
+            <img src="assets/list.webp" alt="株暦の保有株一覧画面" width="720" height="1600" />
+          </figure>
+          <figure class="phone-shot phone-shot--offset" data-lightbox="assets/detail-actions.webp" data-caption="株の詳細画面 — 撮影・手入れ・照度計測・履歴をひと目で確認">
+            <img src="assets/detail-actions.webp" alt="株暦の株詳細画面" width="720" height="1600" />
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="section section-warm">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-label">Features</p>
+          <h2>「あとで見比べたい」「あの鉢どれだっけ」を解決する 4 つの仕組み</h2>
+          <p>撮影のズレ、似た個体の取り違え、サイズ測定の手間、季節ごとの環境記録まで、室内栽培の実運用に合わせて作り込んでいます。</p>
+        </div>
+
+        <div class="feature-stack">
+          <article class="feature-card">
+            <div class="feature-copy">
+              <span class="feature-num">01 / PHOTO &amp; COMPARE</span>
+              <h3>前回の写真を半透明で重ねて撮影。<br />2 つの日付をスライダーで比較。</h3>
+              <p>株の詳細からカメラを開くと、直前の写真を半透明で重ねて表示します。角度と距離が自然に揃うため、塊根の太りや葉の展開がひと目で分かります。</p>
+              <ul class="feature-list">
+                <li>重ね画像の濃さはスライダー調整・ワンタップで表示切替</li>
+                <li>過去 2 枚の写真をスライダーまたは左右並びでじっくり比較</li>
+                <li>SNS 共有用の成長比較カードを作成可能（元写真の位置情報は除去）</li>
+              </ul>
+            </div>
+            <div class="feature-media">
+              <figure class="shot-frame" data-lightbox="assets/ghost.webp" data-caption="前回の写真を重ねたカメラ撮影（ゴースト撮影）">
+                <img src="assets/ghost.webp" alt="前回の写真を重ねた撮影画面" loading="lazy" width="720" height="1600" />
+                <figcaption>前回の写真を重ねて撮影</figcaption>
+              </figure>
+              <figure class="shot-frame" data-lightbox="assets/compare.webp" data-caption="2 つの日付の写真をスライダーで比較">
+                <img src="assets/compare.webp" alt="2つの日付の写真比較画面" loading="lazy" width="720" height="1600" />
+                <figcaption>2 つの日付を見比べる</figcaption>
+              </figure>
+            </div>
+          </article>
+
+          <article class="feature-card feature-card--reverse">
+            <div class="feature-copy">
+              <span class="feature-num">02 / ON-DEVICE OCR &amp; QR</span>
+              <h3>鉢ラベルの文字・QR・見た目で、<br />どの株かを端末内で自動判別。</h3>
+              <p>一覧からまとめて撮った写真も、写り込んだ鉢ラベルの文字を日本語 OCR で読み取り、登録済みの株を候補表示します。通信は一切行いません。</p>
+              <ul class="feature-list">
+                <li>全角半角・空白・かなの違いや 1 文字の読み間違いを吸収して照合</li>
+                <li>文字が読めないときは過去写真の見た目特徴（MobileNet V3 Small）で予備照合</li>
+                <li>1 枚に複数の株が写っている場合も、枠を選んで株ごとに切り出し記録</li>
+              </ul>
+            </div>
+            <div class="feature-media feature-media--single">
+              <figure class="shot-frame" data-lightbox="assets/identify-match.webp" data-caption="鉢ラベル一致を確認してから記録を保存">
+                <img src="assets/identify-match.webp" alt="ラベル一致を確認する画面" loading="lazy" width="720" height="1600" />
+                <figcaption>ラベル一致を確認して保存</figcaption>
+              </figure>
+            </div>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-copy">
+              <span class="feature-num">03 / QR TAGS &amp; MEASURE</span>
+              <h3>A4 実寸の QR タグを印刷。<br />写った QR を基準に寸法を計測。</h3>
+              <p>選んだ株の QR タグをミリ単位の実寸 PDF で A4 に並べて出力できます。10mm 以上の平らな差しラベル QR が写真に写っていれば、そのまま長さの基準にして高さ・塊根径・幅を cm で測れます。</p>
+              <ul class="feature-list">
+                <li>差しラベル用・鉢シール用のレイアウトを用意（シート下に 100mm 確認定規つき）</li>
+                <li>QR がない写真でも、鉢の直径・100 円玉・10 円玉・任意の長さを基準に手動計測</li>
+                <li>QR を標準カメラで読むと株暦アプリで該当の株を直接開けます</li>
+              </ul>
+            </div>
+            <div class="feature-media">
+              <figure class="shot-frame" data-lightbox="assets/tags.webp" data-caption="A4 実寸 QR タグの作成と印刷プレビュー">
+                <img src="assets/tags.webp" alt="QRタグ作成画面" loading="lazy" width="720" height="1600" />
+                <figcaption>A4 実寸 QR タグを作成</figcaption>
+              </figure>
+              <figure class="shot-frame" data-lightbox="assets/measure-cal.webp" data-caption="10mm 以上の QR コードを基準にして株の寸法を計測">
+                <img src="assets/measure-cal.webp" alt="QRを基準にした寸法計測画面" loading="lazy" width="720" height="1600" />
+                <figcaption>QR を基準に寸法を計測</figcaption>
+              </figure>
+            </div>
+          </article>
+
+          <article class="feature-card feature-card--reverse">
+            <div class="feature-copy">
+              <span class="feature-num">04 / CYCLE &amp; ENVIRONMENT</span>
+              <h3>12 か月の生育サイクルとチャート。<br />SwitchBot 温湿度・照度もまとめて記録。</h3>
+              <p>サイズ推移・高さ・塊根径のチャートに、照度・室温・湿度・屋外気温を重ねて表示。新葉・開花・休眠・植え替えの出来事を環境データと一緒に振り返れます。</p>
+              <ul class="feature-list">
+                <li>塊根・多肉・庭木の 12 か月生育サイクルを内蔵（株ごとに編集可能）</li>
+                <li>SwitchBot 温湿度計の Bluetooth 広告から直接読み取り（クラウド・アカウント不要）</li>
+                <li>植え替え時の鉢サイズ・用土配合（再利用可）・肥料・根の写真を履歴保存</li>
+              </ul>
+            </div>
+            <div class="feature-media feature-media--single">
+              <figure class="shot-frame" data-lightbox="assets/cycle-chart.webp" data-caption="成長チャート・環境データ・12か月生育サイクル">
+                <img src="assets/cycle-chart.webp" alt="成長チャートと生育サイクル画面" loading="lazy" width="720" height="1600" />
+                <figcaption>成長チャートと生育サイクル</figcaption>
+              </figure>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="guides" class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-label">Practical Guides</p>
+          <h2>現場で迷わないための使い方ガイド</h2>
+          <p>鉢ラベルの運用、SwitchBot 連携、端末容量を圧迫しないバックアップ設計など、よく聞かれるポイントをまとめました。</p>
+        </div>
+
+        <div class="guide-tabs" role="tablist" aria-label="使い方ガイド切り替え">
+          <button class="tab-btn" type="button" role="tab" id="tab-label" aria-controls="panel-label" aria-selected="true">鉢ラベル・QR タグ</button>
+          <button class="tab-btn" type="button" role="tab" id="tab-env" aria-controls="panel-env" aria-selected="false">SwitchBot・照度ログ</button>
+          <button class="tab-btn" type="button" role="tab" id="tab-backup" aria-controls="panel-backup" aria-selected="false">バックアップ・Google ドライブ</button>
+        </div>
+
+        <div class="guide-panel" role="tabpanel" id="panel-label" aria-labelledby="tab-label">
+          <h3>鉢ラベルの付け方と、QR タグ計測のコツ</h3>
+          <p>株ごとに短いラベル（例: <code>ゲチリス01</code>、<code>ケラリア01</code>）を付けておくと、大量に撮った写真も迷わず整理できます。</p>
+          <div class="guide-grid">
+            <div class="guide-step">
+              <strong>1. 印刷は「100%（実際のサイズ）」で</strong>
+              <span>A4 PDF を出力するときは拡大縮小をオフにし、シート下の 100mm 定規が実寸と一致しているか確認します。</span>
+            </div>
+            <div class="guide-step">
+              <strong>2. 寸法計測には 10mm 以上の差しラベル</strong>
+              <span>平らな差しラベルで QR 一辺が 10mm 以上のときだけ自動基準になります。曲面の鉢シールは識別専用です。</span>
+            </div>
+            <div class="guide-step">
+              <strong>3. 撮影時の置き方</strong>
+              <span>タグを立てて株の手前と同じ面に、カメラへ正対させると読み取りと寸法精度が安定します。</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="guide-panel" role="tabpanel" id="panel-env" aria-labelledby="tab-env" hidden>
+          <h3>SwitchBot 温湿度計と照度センサーの活用</h3>
+          <p>開花・新葉・発根・休眠などの出来事には、その時点（または直前 7 日間）の環境データを自動で紐づけて残せます。</p>
+          <div class="guide-grid">
+            <div class="guide-step">
+              <strong>対応 SwitchBot 機種</strong>
+              <span>Meter / Meter Plus / 防水温湿度計 / ハブ2 に対応。Bluetooth 広告を直接読むため、クラウド連携やログインは不要です。</span>
+            </div>
+            <div class="guide-step">
+              <strong>照度（lx）の測り方</strong>
+              <span>株の詳細画面「照度を測る」で端末の光センサーを使い数秒の平均を記録します。画面上側を光源に向けて株の位置で測ってください。</span>
+            </div>
+            <div class="guide-step">
+              <strong>定期ログと屋外天気</strong>
+              <span>設定で近くの SwitchBot を約 60 分おきに自動記録できます（初期オフ）。屋外天気もオン時のみ 0.1 度に丸めた位置で取得します。</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="guide-panel" role="tabpanel" id="panel-backup" aria-labelledby="tab-backup" hidden>
+          <h3>写真が増えても安心なデータ管理・機種変更</h3>
+          <p>すべての記録は端末内の Room とアプリ内ストレージに保存されます。写真が増えてきたら Google ドライブ退避で端末容量を節約できます。</p>
+          <div class="guide-grid">
+            <div class="guide-step">
+              <strong>ZIP 丸ごと書き出し・復元</strong>
+              <span>株・ラベル・記録・植え替え・特徴量・タグ ID を <code>manifest.json</code> と写真まとめて ZIP 化。置き換え復元なら印刷済み QR タグもそのまま使えます。</span>
+            </div>
+            <div class="guide-step">
+              <strong>Google ドライブ原本退避</strong>
+              <span>マイドライブの「株暦」フォルダに原本を自動送信（権限は <code>drive.file</code> のみ）。照合済み写真は 1600px 見本に置き換えて空き容量を確保できます。</span>
+            </div>
+            <div class="guide-step">
+              <strong>オフラインでも壊れない設計</strong>
+              <span>ドライブ連携や天気設定をオフのままでも、撮影・判別・比較・計測・生育サイクルなど主要機能はすべて動作します。</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="privacy" class="section section-warm">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-label">Privacy &amp; Architecture</p>
+          <h2>写真もコレクションも、自分の手元に置き続ける設計</h2>
+          <p>外部サーバーに写真を預けたり、アカウント登録を強制したりしません。</p>
+        </div>
+
+        <div class="spec-grid">
+          <div class="spec-card">
+            <h3>判別・OCR はすべて端末内</h3>
+            <p>日本語文字認識（ML Kit）と見た目照合モデル（MobileNet V3 Small）をアプリに同梱。判別時に外部へ写真を送信しません。</p>
+          </div>
+          <div class="spec-card">
+            <h3>最小限の任意通信のみ</h3>
+            <p>通信が発生するのは、設定でオンにした「屋外の天気取得（0.1 度に丸めた位置情報）」と「Google ドライブ保存」のときだけです。</p>
+          </div>
+          <div class="spec-card">
+            <h3>SNS 連携なし・EXIF 除去</h3>
+            <p>共有は Android の標準共有シートのみ。共有カードは新規画像として生成するため、元写真の位置情報（EXIF）は載りません。</p>
+          </div>
+          <div class="spec-card">
+            <h3>無料・広告なし・オープン設計</h3>
+            <p>課金や広告 SDK、行動トラッキングは一切入れていません。長く育てる株の記録を落ち着いて残せます。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-label">FAQ</p>
+          <h2>よくある質問</h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>オフライン環境やアカウント登録なしでも使えますか？</summary>
+            <p>はい。アカウント登録は不要で、撮影・ラベル判別・比較・計測・生育サイクル・ZIP バックアップまでオフラインでそのまま利用できます。</p>
+          </details>
+          <details class="faq-item">
+            <summary>写真が増えてスマホの容量がいっぱいになりませんか？</summary>
+            <p>設定からご自身の Google ドライブ（「株暦」フォルダ）へ原本を退避し、端末内を長辺 1600px の軽量プレビューへ置き換える機能があります。全画面表示や比較・計測のときだけ原本を読み込みます。</p>
+          </details>
+          <details class="faq-item">
+            <summary>機種変更したら印刷した QR タグは作り直しになりますか？</summary>
+            <p>いいえ。ZIP バックアップの「置き換えで読み込み」または Google ドライブの「この端末に復元」を使うと、コレクション ID と株 ID が引き継がれるため、すでに鉢に挿している QR タグをそのまま使い続けられます。</p>
+          </details>
+          <details class="faq-item">
+            <summary>iOS（iPhone）版はありますか？</summary>
+            <p>現在は Android 専用（Android 8.0 以降）です。不具合報告やご要望は GitHub Issues からお寄せください。</p>
+          </details>
+        </div>
+      </div>
+    </section>
   </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© 2026 株暦（Kabureki）</div>
+      <div class="footer-links">
+        <a href="privacy-policy.html">プライバシーポリシー</a>
+        <a href="https://github.com/gashu/kabureki-site/issues" target="_blank" rel="noopener noreferrer">お問い合わせ・不具合報告</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="スクリーンショット拡大表示">
+    <div class="lightbox-inner">
+      <button class="lightbox-close" id="lightbox-close" type="button" aria-label="閉じる">×</button>
+      <img id="lightbox-img" src="" alt="" />
+      <p class="lightbox-caption" id="lightbox-caption"></p>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      // Guide tabs
+      const tabs = Array.from(document.querySelectorAll('[role="tab"]'));
+      const panels = Array.from(document.querySelectorAll('[role="tabpanel"]'));
+
+      function activateTab(target) {
+        tabs.forEach((tab) => {
+          const selected = tab === target;
+          tab.setAttribute("aria-selected", String(selected));
+        });
+        panels.forEach((panel) => {
+          panel.hidden = panel.id !== target.getAttribute("aria-controls");
+        });
+      }
+
+      tabs.forEach((tab) => {
+        tab.addEventListener("click", () => activateTab(tab));
+      });
+
+      // Screenshot lightbox
+      const lightbox = document.getElementById("lightbox");
+      const lightboxImg = document.getElementById("lightbox-img");
+      const lightboxCaption = document.getElementById("lightbox-caption");
+      const lightboxClose = document.getElementById("lightbox-close");
+
+      function closeLightbox() {
+        lightbox.hidden = true;
+        lightboxImg.src = "";
+      }
+
+      document.querySelectorAll("[data-lightbox]").forEach((el) => {
+        el.addEventListener("click", () => {
+          lightboxImg.src = el.getAttribute("data-lightbox");
+          lightboxImg.alt = el.getAttribute("data-caption") || "";
+          lightboxCaption.textContent = el.getAttribute("data-caption") || "";
+          lightbox.hidden = false;
+          lightboxClose.focus();
+        });
+      });
+
+      lightboxClose.addEventListener("click", closeLightbox);
+      lightbox.addEventListener("click", (event) => {
+        if (event.target === lightbox) closeLightbox();
+      });
+      document.addEventListener("keydown", (event) => {
+        if (event.key === "Escape" && !lightbox.hidden) closeLightbox();
+      });
+    })();
+  </script>
 </body>
 </html>
