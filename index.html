@@ -53,7 +53,7 @@
           </ul>
           <div class="hero-actions">
             <a class="btn btn-primary" href="#features">できることを見る</a>
-            <a class="btn" href="#guides">使い方のメモ</a>
+            <a class="btn" href="#guides">使い方を見る</a>
           </div>
           <p class="hero-note">Android 8.0（API 26）以降対応 / Google Play 公開準備中</p>
         </div>
@@ -168,20 +168,20 @@
     <section id="guides" class="section">
       <div class="container">
         <div class="section-head">
-          <p class="section-label">使い方</p>
-          <h2>使い方のメモ</h2>
-          <p>ラベルや QR タグ・SwitchBot・バックアップまわりの仕様です。</p>
+          <p class="section-label">ガイド</p>
+          <h2>主な使い方</h2>
+          <p>ラベルの印刷や SwitchBot 連携、バックアップの手順をまとめています。</p>
         </div>
 
-        <div class="guide-tabs" role="tablist" aria-label="使い方メモの切り替え">
+        <div class="guide-tabs" role="tablist" aria-label="使い方の切り替え">
           <button class="tab-btn" type="button" role="tab" id="tab-label" aria-controls="panel-label" aria-selected="true">ラベルと QR タグ</button>
           <button class="tab-btn" type="button" role="tab" id="tab-env" aria-controls="panel-env" aria-selected="false">SwitchBot と照度</button>
           <button class="tab-btn" type="button" role="tab" id="tab-backup" aria-controls="panel-backup" aria-selected="false">バックアップとドライブ</button>
         </div>
 
         <div class="guide-panel" role="tabpanel" id="panel-label" aria-labelledby="tab-label">
-          <h3>ラベルの付け方と QR タグ計測の目安</h3>
-          <p>鉢やタグに株ごとの短い文字（例: <code>ゲチリス01</code>）を入れておくと判別が安定します。タグがなくても手動で選んで記録できます。</p>
+          <h3>ラベルの付け方と QR コード計測のポイント</h3>
+          <p>鉢やタグに株ごとの短い名前（例: <code>ゲチリス01</code>）を入れておくと判別が安定します。タグがなくても手動で選んで記録できます。</p>
           <div class="guide-grid">
             <div class="guide-step">
               <strong>1. 印刷は「100%（実際のサイズ）」</strong>
@@ -204,7 +204,7 @@
           <div class="guide-grid">
             <div class="guide-step">
               <strong>対応している SwitchBot 機種</strong>
-              <span>Meter / Meter Plus / 防水温湿度計 / ハブ2 に対応しています。Bluetooth の広告信号から直接読むためログインは要りません。</span>
+              <span>Meter / Meter Plus / 防水温湿度計 / ハブ2 に対応しています。Bluetooth で直接読み取るため、SwitchBot アカウントでのログインは不要です。</span>
             </div>
             <div class="guide-step">
               <strong>照度（lx）の測り方</strong>
@@ -223,11 +223,11 @@
           <div class="guide-grid">
             <div class="guide-step">
               <strong>ZIP での書き出し・読み込み</strong>
-              <span>株・ラベル・記録・植え替え・特徴量・タグ ID を <code>manifest.json</code> と写真まとめて ZIP にできます。置き換え復元なら印刷済みの QR タグもそのまま使えます。</span>
+              <span>株の情報や記録・写真をまとめて 1 つの ZIP ファイルに書き出せます。置き換えで復元すれば、印刷済みの QR タグもそのまま使えます。</span>
             </div>
             <div class="guide-step">
               <strong>Google ドライブへの原本退避</strong>
-              <span>マイドライブの「株暦」フォルダに原本を保存します（権限は <code>drive.file</code> のみ）。照合が済んだ写真は 1600px の見本に置き換えて端末の空き容量を増やせます。</span>
+              <span>マイドライブの「株暦」フォルダに写真原本を保存します（このアプリが作成したファイルのみにアクセスします）。保存済みの写真は軽量版に置き換えて端末の空き容量を増やせます。</span>
             </div>
             <div class="guide-step">
               <strong>オフラインでの動作</strong>
@@ -243,7 +243,7 @@
         <div class="section-head">
           <p class="section-label">プライバシー</p>
           <h2>データと通信について</h2>
-          <p>記録や写真は端末の中に置きます。アカウント登録は不要です。</p>
+          <p>記録や写真は端末の中に保存されます。アカウント登録は不要です。</p>
         </div>
 
         <div class="spec-grid">
@@ -253,7 +253,7 @@
           </div>
           <div class="spec-card">
             <h3>通信するのは設定オン時のみ</h3>
-            <p>外部と通信するのは設定でオンにした「屋外の天気取得（0.1 度に丸めた位置のみ送信）」と「Google ドライブ保存」のときだけです。</p>
+            <p>外部と通信するのは設定でオンにした「屋外の天気取得（おおよその位置情報のみ送信）」と「Google ドライブ保存」のときだけです。</p>
           </div>
           <div class="spec-card">
             <h3>SNS 連携なし・位置情報除去</h3>
@@ -261,7 +261,7 @@
           </div>
           <div class="spec-card">
             <h3>無料・広告なし</h3>
-            <p>月額課金や広告・行動トラッキング用の SDK は入れていません。</p>
+            <p>月額課金や広告はありません。利用者の行動を追跡する仕組みも入れていません。</p>
           </div>
         </div>
       </div>
