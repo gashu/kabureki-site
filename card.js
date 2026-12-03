@@ -175,13 +175,8 @@
 
     const specLine = document.getElementById("tag-spec-line");
     if (card.qrMm > 0) {
-      const kindLabel =
-        card.kind === "S"
-          ? card.qrMm >= 10
-            ? "差しラベル（寸法計測対応）"
-            : "差しラベル"
-          : "貼るシール";
-      specLine.textContent = "タグ仕様: " + kindLabel + " / QR " + card.qrMm + " mm";
+      const measureLabel = card.qrMm >= 10 ? "寸法計測対応（平らな面で使用）" : "株の判別専用";
+      specLine.textContent = "タグ仕様: QR " + card.qrMm + " mm / " + measureLabel;
       specLine.classList.remove("hidden");
     }
 
