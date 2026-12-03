@@ -133,7 +133,7 @@
 
     const sourceEl = document.getElementById("plant-source");
     if (card.source) {
-      sourceEl.textContent = "販売元: " + card.source;
+      sourceEl.textContent = "提供元: " + card.source;
       sourceEl.classList.remove("hidden");
     }
 
