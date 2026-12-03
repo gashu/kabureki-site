@@ -50,7 +50,7 @@
     if (!trimmed) return "";
     try {
       const parsed = new URL(trimmed);
-      if (parsed.protocol === "https:" || parsed.protocol === "http:") {
+      if (parsed.protocol === "https:") {
         return parsed.toString();
       }
     } catch (_) {
@@ -147,6 +147,12 @@
     if (card.url) {
       const linkEl = document.getElementById("external-link");
       linkEl.href = card.url;
+      try {
+        const host = new URL(card.url).hostname;
+        linkEl.textContent = "案内ページを開く（" + host + "）";
+      } catch (_) {
+        linkEl.textContent = "案内ページを開く";
+      }
       externalSection.classList.remove("hidden");
     }
 
@@ -169,6 +175,7 @@
     const platformNote = document.getElementById("platform-note");
     const ua = typeof navigator !== "undefined" ? navigator.userAgent : "";
     if (/iPhone|iPad|iPod/i.test(ua)) {
+      importLink.classList.add("hidden");
       platformNote.textContent =
         "「株暦」アプリは現在Android版のみ提供しています。iPhoneやiPadでは、このページをブックマークして育成メモや検索リンクをご利用ください。";
     }
