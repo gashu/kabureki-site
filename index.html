@@ -123,8 +123,8 @@
           <article class="feature-card">
             <div class="feature-copy">
               <span class="feature-num">タグと計測</span>
-              <h3>QRコード付きタグを印刷して、写ったタグを基準に寸法を測る。</h3>
-              <p>選んだ株のQRコード付きタグをA4用紙に並べて印刷可能なPDFとして出力します。QRコードの一辺が10mm以上で平らな面にあれば、そのまま基準にして高さ・幹径・幅の目安を測れます。</p>
+              <h3>QRコード付きタグを印刷して、QRコードを基準に寸法を測る。</h3>
+              <p>選んだ株のQRコード付きタグをA4用紙に並べて印刷可能なPDFとして出力します。一辺が10mm以上のQRコードが平らな面にあれば、自動で基準として認識し、高さ・幹径・幅の目安を測れます。</p>
               <ul class="feature-list">
                 <li>「挿しラベル」「QR＋1行名前」「QRコードのみ」の3つの形から選べます（シート下にサイズ確認用の100mm定規付き）</li>
                 <li>QRコードがない写真でも、鉢の直径・100円玉・10円玉・自分で入力した長さを基準に計測できます</li>
@@ -192,8 +192,8 @@
               <span>QRコードの一辺が10mm以上で平らな面にあれば、どの形でも自動で計測の基準になります。8mmは株の判別専用です。丸鉢などの曲面に貼った場合も誤差が出るため、判別用としてお使いください。</span>
             </div>
             <div class="guide-step">
-              <strong>3. タグの置き方</strong>
-              <span>タグを株の手前に立ててカメラの正面に向けて撮ると、読み取りと計測の精度が安定します。</span>
+              <strong>3. 計測しやすい撮り方</strong>
+              <span>QRコードを株と同じくらいの奥行きに合わせ、カメラの正面に向けて撮ると、読み取りと計測の精度が安定します。</span>
             </div>
           </div>
         </div>
@@ -208,7 +208,7 @@
             </div>
             <div class="guide-step">
               <strong>照度（lx）の測り方</strong>
-              <span>「照度を測る」を使うと端末の光センサーで数秒間の平均値を記録します。画面の上側を光源に向け、株の位置で測ります。</span>
+              <span>「照度を測る」を使うと端末の光センサーで数秒間の平均値を記録します。画面の上側を光源に向け、株の位置で測ります（端末センサーによる目安値のため、機種により誤差があります）。</span>
             </div>
             <div class="guide-step">
               <strong>定期記録と屋外の天気</strong>
@@ -253,7 +253,7 @@
           </div>
           <div class="spec-card">
             <h3>通信するのは設定をオンにしたときだけ</h3>
-            <p>外部と通信するのは設定でオンにした「屋外の天気取得（おおよその位置情報のみ送信）」と「Googleドライブへの保存」のときだけです。</p>
+            <p>アプリ本体が自動で外部通信を行うのは、設定でオンにした「屋外の天気取得（おおよその位置情報のみ送信）」と「Googleドライブへの保存」のときだけです（ユーザー操作で外部ブラウザを開く場合を除きます）。</p>
           </div>
           <div class="spec-card">
             <h3>SNS連携なし・位置情報を除去</h3>
@@ -306,7 +306,10 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <div>© 2026 株暦（Kabureki）</div>
+      <div>
+        © 2026 株暦（Kabureki）<br />
+        <small>QRコードは株式会社デンソーウェーブの登録商標です。SwitchBotはWONDERLABS, INC.の商標または登録商標です（本アプリはSwitchBotの公式アプリではありません）。Android、Google Play、Googleドライブ、GoogleはGoogle LLCの商標です。</small>
+      </div>
       <div class="footer-links">
         <a href="privacy-policy.html">プライバシーポリシー</a>
         <a href="https://github.com/gashu/kabureki-site/issues" target="_blank" rel="noopener noreferrer">お問い合わせ・不具合報告</a>
