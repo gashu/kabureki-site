@@ -15,7 +15,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=20261210" />
+  <link rel="stylesheet" href="styles.css?v=20261210-2" />
   <style>[hidden]{display:none!important;}</style>
 </head>
 <body>
@@ -39,124 +39,74 @@
   </header>
 
   <main id="top">
-    <div class="mode-bar">
-      <div class="container mode-bar-inner">
-        <div class="mode-switch" role="tablist" aria-label="表示する機能の切り替え">
-          <button
-            class="mode-tab"
-            type="button"
-            role="tab"
-            id="mode-tab-kabureki"
-            data-mode-tab="kabureki"
-            aria-controls="hero-kabureki features-kabureki"
-            aria-selected="true"
-          >
-            <span class="mode-tab-title">株暦</span>
-            <span class="mode-tab-sub">保有株の記録・管理</span>
-          </button>
-          <button
-            class="mode-tab"
-            type="button"
-            role="tab"
-            id="mode-tab-tanereki"
-            data-mode-tab="tanereki"
-            aria-controls="hero-tanereki features-tanereki"
-            aria-selected="false"
-          >
-            <span class="mode-tab-title">種暦</span>
-            <span class="mode-tab-sub">種まき・実生の記録</span>
-          </button>
-        </div>
-        <p class="mode-bar-hint">1つのアプリ内で「株暦」と「種暦」を切り替えて使えます</p>
-      </div>
-    </div>
-
     <section class="hero">
-      <div class="container">
-        <div
-          class="hero-grid mode-panel"
-          id="hero-kabureki"
-          role="tabpanel"
-          aria-labelledby="mode-tab-kabureki"
-          data-mode-panel="kabureki"
-        >
-          <div>
-            <span class="hero-kicker">Androidアプリ</span>
-            <h1>植物を個体ごとに<br />記録・管理</h1>
-            <p class="hero-lead">
-              ラベルやQRコードで株を判別し、写真の重ね撮り・比較、サイズ計測、生育サイクルや温湿度の記録までまとめて行えます。アプリ内の「種暦」タブで種まきからの実生記録にも対応しています。
-            </p>
-            <ul class="hero-points">
-              <li>端末内で完結（オフライン対応）</li>
-              <li>無料・広告なし・アカウント登録不要</li>
-              <li>ZIPバックアップ・Googleドライブ保存</li>
-            </ul>
-            <div class="hero-actions">
-              <a class="btn btn-primary" href="#features">できることを見る</a>
-              <a class="btn" href="#guides">使い方を見る</a>
-            </div>
-            <p class="hero-note">Android 8.0以降対応 / Google Play 公開準備中</p>
+      <div class="container hero-grid">
+        <div>
+          <span class="hero-kicker">Androidアプリ</span>
+          <h1>植物を個体ごとに<br />記録・管理</h1>
+          <p class="hero-lead">
+            ラベルやQRコードで株を判別し、写真の重ね撮り・比較、サイズ計測、生育サイクルや温湿度の記録、種まきからの実生記録（種暦）までまとめて行えます。
+          </p>
+          <ul class="hero-points">
+            <li>端末内で完結（オフライン対応）</li>
+            <li>無料・広告なし・アカウント登録不要</li>
+            <li>ZIPバックアップ・Googleドライブ保存</li>
+          </ul>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#features">できることを見る</a>
+            <a class="btn" href="#guides">使い方を見る</a>
           </div>
-
-          <div class="hero-visual">
-            <figure class="phone-shot" data-lightbox="assets/list.webp" data-caption="保有株の一覧。タグ、ラベル、水やりの経過日数で絞り込めます。">
-              <img src="assets/list.webp" alt="株暦の保有株一覧画面" width="720" height="1600" />
-            </figure>
-            <figure class="phone-shot phone-shot--offset" data-lightbox="assets/detail-actions.webp" data-caption="株の詳細画面。撮影や手入れの記録、照度計測、過去の履歴をまとめて管理できます。">
-              <img src="assets/detail-actions.webp" alt="株暦の株詳細画面" width="720" height="1600" />
-            </figure>
-          </div>
+          <p class="hero-note">Android 8.0以降対応 / Google Play 公開準備中</p>
         </div>
 
-        <div
-          class="hero-grid mode-panel"
-          id="hero-tanereki"
-          role="tabpanel"
-          aria-labelledby="mode-tab-tanereki"
-          data-mode-panel="tanereki"
-          hidden
-        >
-          <div>
-            <span class="hero-kicker">株暦アプリ内・実生記録タブ</span>
-            <p class="hero-title" role="heading" aria-level="2">種まきから鉢上げまで、<br />実生の毎日を記録</p>
-            <p class="hero-lead">
-              まいた種ごとの発芽数や温湿度を、毎日1タップの見回りで記録できます。日めくり成長ビューや発芽カーブで発芽率の推移を振り返り、育った苗はそのまま鉢上げして株暦へ管理を引き継げます。
-            </p>
-            <ul class="hero-points">
-              <li>毎日1タップで見回り・発芽カウント</li>
-              <li>日めくり成長ビュー・発芽カーブ</li>
-              <li>育った苗をそのまま株暦へ鉢上げ</li>
-            </ul>
-            <div class="hero-actions">
-              <a class="btn btn-primary" href="#features">できることを見る</a>
-              <a class="btn" href="#guides">使い方を見る</a>
-            </div>
-            <p class="hero-note">Android 8.0以降対応 / Google Play 公開準備中（株暦アプリの上部タブから切り替えて使えます）</p>
-          </div>
-
-          <div class="hero-visual">
-            <figure class="phone-shot" data-lightbox="assets/tanereki-list.webp" data-caption="種暦の一覧画面。今日の見回り進捗と1タップ記録ボタンで毎日の管理を手早く行えます。">
-              <img src="assets/tanereki-list.webp" alt="種暦の一覧と1タップ見回り画面" width="756" height="1344" />
-            </figure>
-            <figure class="phone-shot phone-shot--offset" data-lightbox="assets/tanereki-detail.webp" data-caption="種暦の詳細画面。日めくり成長ビューと発芽カーブで発芽の推移を振り返れます。">
-              <img src="assets/tanereki-detail.webp" alt="種暦の日めくり成長ビューと発芽カーブ画面" width="756" height="1344" />
-            </figure>
-          </div>
+        <div class="hero-visual">
+          <figure class="phone-shot" data-lightbox="assets/list.webp" data-caption="保有株の一覧。タグ、ラベル、水やりの経過日数で絞り込めます。">
+            <img src="assets/list.webp" alt="株暦の保有株一覧画面" width="720" height="1600" />
+          </figure>
+          <figure class="phone-shot phone-shot--offset" data-lightbox="assets/detail-actions.webp" data-caption="株の詳細画面。撮影や手入れの記録、照度計測、過去の履歴をまとめて管理できます。">
+            <img src="assets/detail-actions.webp" alt="株暦の株詳細画面" width="720" height="1600" />
+          </figure>
         </div>
       </div>
     </section>
 
     <section id="features" class="section section-warm">
       <div class="container">
-        <div class="section-head-row">
-          <div class="section-head">
-            <p class="section-label">機能</p>
-            <h2 id="features-heading">株暦でできること</h2>
-            <p id="features-lead">撮影・判別・比較・計測・環境の記録など、普段の植物管理に使う機能をまとめています。</p>
-          </div>
-          <div class="mode-switch-compact" role="group" aria-label="表示する機能の切り替え">
-            <button class="mode-pill-btn" type="button" data-mode-pill="kabureki" aria-pressed="true">株暦</button>
-            <button class="mode-pill-btn" type="button" data-mode-pill="tanereki" aria-pressed="false">種暦</button>
+        <div class="section-head">
+          <p class="section-label">機能</p>
+          <h2 id="features-heading">株暦でできること</h2>
+          <p id="features-lead">撮影・判別・比較・計測・環境の記録など、普段の植物管理に使う機能をまとめています。</p>
+        </div>
+
+        <div class="mode-bar">
+          <div class="mode-bar-inner">
+            <div class="mode-switch" role="tablist" aria-label="表示する機能の切り替え">
+              <button
+                class="mode-tab"
+                type="button"
+                role="tab"
+                id="mode-tab-kabureki"
+                data-mode-tab="kabureki"
+                aria-controls="features-kabureki"
+                aria-selected="true"
+              >
+                <span class="mode-tab-title">株暦</span>
+                <span class="mode-tab-sub">保有株の記録・管理</span>
+              </button>
+              <button
+                class="mode-tab"
+                type="button"
+                role="tab"
+                id="mode-tab-tanereki"
+                data-mode-tab="tanereki"
+                aria-controls="features-tanereki"
+                aria-selected="false"
+              >
+                <span class="mode-tab-title">種暦</span>
+                <span class="mode-tab-sub">種まき・実生の記録</span>
+              </button>
+            </div>
+            <p class="mode-bar-hint">1つのアプリ内で「株暦」と「種暦」を切り替えて使えます</p>
           </div>
         </div>
 
@@ -539,7 +489,6 @@
       });
 
       const modeTabs = Array.from(document.querySelectorAll("[data-mode-tab]"));
-      const modePills = Array.from(document.querySelectorAll("[data-mode-pill]"));
       const modePanels = Array.from(document.querySelectorAll("[data-mode-panel]"));
       const featuresHeading = document.getElementById("features-heading");
       const featuresLead = document.getElementById("features-lead");
@@ -566,11 +515,6 @@
           const selected = tab.getAttribute("data-mode-tab") === nextMode;
           tab.setAttribute("aria-selected", String(selected));
           tab.setAttribute("tabindex", selected ? "0" : "-1");
-        });
-
-        modePills.forEach((pill) => {
-          const pressed = pill.getAttribute("data-mode-pill") === nextMode;
-          pill.setAttribute("aria-pressed", String(pressed));
         });
 
         modePanels.forEach((panel) => {
@@ -613,12 +557,6 @@
           const nextTab = modeTabs[(index + dir + modeTabs.length) % modeTabs.length];
           activateMode(nextTab.getAttribute("data-mode-tab"));
           nextTab.focus();
-        });
-      });
-
-      modePills.forEach((pill) => {
-        pill.addEventListener("click", () => {
-          activateMode(pill.getAttribute("data-mode-pill"));
         });
       });
 
