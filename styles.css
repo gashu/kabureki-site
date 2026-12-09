@@ -294,6 +294,7 @@ a {
   }
 }
 
+[hidden],
 .mode-panel[hidden] {
   display: none !important;
 }
