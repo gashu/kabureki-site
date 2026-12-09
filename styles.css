@@ -148,15 +148,15 @@ a {
   }
 }
 
-/* Mode Switcher (株暦 / 種暦) */
+/* Mode Switcher (株暦 / 種暦) inside Features section */
 .mode-bar {
-  padding: 20px 0 0;
+  margin-bottom: clamp(24px, 3.6vw, 36px);
 }
 
 .mode-bar-inner {
   display: flex;
   flex-direction: column;
-  align-items: center;
+  align-items: flex-start;
   gap: 8px;
 }
 
@@ -229,69 +229,8 @@ a {
 
 .mode-bar-hint {
   margin: 0;
-  font-size: 0.78rem;
+  font-size: 0.82rem;
   color: var(--muted);
-}
-
-/* Compact inline mode switch inside Features section */
-.section-head-row {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: flex-end;
-  justify-content: space-between;
-  gap: 18px 24px;
-  margin-bottom: clamp(28px, 4vw, 44px);
-}
-
-.section-head-row .section-head {
-  margin-bottom: 0;
-}
-
-.mode-switch-compact {
-  display: inline-grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 4px;
-  padding: 4px;
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: 999px;
-  box-shadow: var(--shadow-sm);
-  flex-shrink: 0;
-}
-
-.mode-pill-btn {
-  padding: 7px 18px;
-  border: 0;
-  border-radius: 999px;
-  background: transparent;
-  color: var(--muted);
-  font-family: var(--font-serif);
-  font-size: 0.92rem;
-  font-weight: 700;
-  letter-spacing: 0.04em;
-  cursor: pointer;
-  transition: background-color 0.18s ease, color 0.18s ease;
-}
-
-.mode-pill-btn:hover:not([aria-pressed="true"]) {
-  color: var(--ink);
-  background: var(--forest-soft);
-}
-
-.mode-pill-btn:focus-visible {
-  outline: 2px solid var(--forest);
-  outline-offset: 2px;
-}
-
-.mode-pill-btn[aria-pressed="true"] {
-  background: var(--forest);
-  color: #ffffff;
-}
-
-@media (prefers-color-scheme: dark) {
-  .mode-pill-btn[aria-pressed="true"] {
-    color: #0b1912;
-  }
 }
 
 [hidden],
@@ -346,7 +285,7 @@ a {
 
 /* Hero */
 .hero {
-  padding: clamp(28px, 5vw, 56px) 0 clamp(48px, 7vw, 88px);
+  padding: clamp(44px, 7vw, 84px) 0 clamp(48px, 7vw, 88px);
 }
 
 .hero-grid {
