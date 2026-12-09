@@ -38,46 +38,134 @@
   </header>
 
   <main id="top">
+    <div class="mode-bar">
+      <div class="container mode-bar-inner">
+        <div class="mode-switch" role="tablist" aria-label="表示する機能の切り替え">
+          <button
+            class="mode-tab"
+            type="button"
+            role="tab"
+            id="mode-tab-kabureki"
+            data-mode-tab="kabureki"
+            aria-controls="hero-kabureki features-kabureki"
+            aria-selected="true"
+          >
+            <span class="mode-tab-title">株暦</span>
+            <span class="mode-tab-sub">保有株の記録・管理</span>
+          </button>
+          <button
+            class="mode-tab"
+            type="button"
+            role="tab"
+            id="mode-tab-tanereki"
+            data-mode-tab="tanereki"
+            aria-controls="hero-tanereki features-tanereki"
+            aria-selected="false"
+          >
+            <span class="mode-tab-title">種暦</span>
+            <span class="mode-tab-sub">種まき・実生の記録</span>
+          </button>
+        </div>
+        <p class="mode-bar-hint">1つのアプリ内で「株暦」と「種暦」を切り替えて使えます</p>
+      </div>
+    </div>
+
     <section class="hero">
-      <div class="container hero-grid">
-        <div>
-          <span class="hero-kicker">Androidアプリ</span>
-          <h1>植物を個体ごとに<br />記録・管理</h1>
-          <p class="hero-lead">
-            ラベルやQRコードで株を判別し、写真の重ね撮り・比較、サイズ計測、生育サイクルや温湿度の記録、種まきからの実生記録（種暦）までまとめて行えます。
-          </p>
-          <ul class="hero-points">
-            <li>端末内で完結（オフライン対応）</li>
-            <li>無料・広告なし・アカウント登録不要</li>
-            <li>ZIPバックアップ・Googleドライブ保存</li>
-          </ul>
-          <div class="hero-actions">
-            <a class="btn btn-primary" href="#features">できることを見る</a>
-            <a class="btn" href="#guides">使い方を見る</a>
+      <div class="container">
+        <div
+          class="hero-grid mode-panel"
+          id="hero-kabureki"
+          role="tabpanel"
+          aria-labelledby="mode-tab-kabureki"
+          data-mode-panel="kabureki"
+        >
+          <div>
+            <span class="hero-kicker">Androidアプリ</span>
+            <h1>植物を個体ごとに<br />記録・管理</h1>
+            <p class="hero-lead">
+              ラベルやQRコードで株を判別し、写真の重ね撮り・比較、サイズ計測、生育サイクルや温湿度の記録までまとめて行えます。アプリ内の「種暦」タブで種まきからの実生記録にも対応しています。
+            </p>
+            <ul class="hero-points">
+              <li>端末内で完結（オフライン対応）</li>
+              <li>無料・広告なし・アカウント登録不要</li>
+              <li>ZIPバックアップ・Googleドライブ保存</li>
+            </ul>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#features">できることを見る</a>
+              <a class="btn" href="#guides">使い方を見る</a>
+            </div>
+            <p class="hero-note">Android 8.0以降対応 / Google Play 公開準備中</p>
           </div>
-          <p class="hero-note">Android 8.0以降対応 / Google Play 公開準備中</p>
+
+          <div class="hero-visual">
+            <figure class="phone-shot" data-lightbox="assets/list.webp" data-caption="保有株の一覧。タグ、ラベル、水やりの経過日数で絞り込めます。">
+              <img src="assets/list.webp" alt="株暦の保有株一覧画面" width="720" height="1600" />
+            </figure>
+            <figure class="phone-shot phone-shot--offset" data-lightbox="assets/detail-actions.webp" data-caption="株の詳細画面。撮影や手入れの記録、照度計測、過去の履歴をまとめて管理できます。">
+              <img src="assets/detail-actions.webp" alt="株暦の株詳細画面" width="720" height="1600" />
+            </figure>
+          </div>
         </div>
 
-        <div class="hero-visual">
-          <figure class="phone-shot" data-lightbox="assets/list.webp" data-caption="保有株の一覧。タグ、ラベル、水やりの経過日数で絞り込めます。">
-            <img src="assets/list.webp" alt="株暦の保有株一覧画面" width="720" height="1600" />
-          </figure>
-          <figure class="phone-shot phone-shot--offset" data-lightbox="assets/detail-actions.webp" data-caption="株の詳細画面。撮影や手入れの記録、照度計測、過去の履歴をまとめて管理できます。">
-            <img src="assets/detail-actions.webp" alt="株暦の株詳細画面" width="720" height="1600" />
-          </figure>
+        <div
+          class="hero-grid mode-panel"
+          id="hero-tanereki"
+          role="tabpanel"
+          aria-labelledby="mode-tab-tanereki"
+          data-mode-panel="tanereki"
+          hidden
+        >
+          <div>
+            <span class="hero-kicker">株暦アプリ内・実生記録タブ</span>
+            <p class="hero-title" role="heading" aria-level="2">種まきから鉢上げまで、<br />実生の毎日を記録</p>
+            <p class="hero-lead">
+              まいた種ごとの発芽数や温湿度を、毎日1タップの見回りで記録できます。日めくり成長ビューや発芽カーブで発芽率の推移を振り返り、育った苗はそのまま鉢上げして株暦へ管理を引き継げます。
+            </p>
+            <ul class="hero-points">
+              <li>毎日1タップで見回り・発芽カウント</li>
+              <li>日めくり成長ビュー・発芽カーブ</li>
+              <li>育った苗をそのまま株暦へ鉢上げ</li>
+            </ul>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#features">できることを見る</a>
+              <a class="btn" href="#guides">使い方を見る</a>
+            </div>
+            <p class="hero-note">Android 8.0以降対応 / Google Play 公開準備中（株暦アプリの上部タブから切り替えて使えます）</p>
+          </div>
+
+          <div class="hero-visual">
+            <figure class="phone-shot" data-lightbox="assets/tanereki-list.webp" data-caption="種暦の一覧画面。今日の見回り進捗と1タップ記録ボタンで毎日の管理を手早く行えます。">
+              <img src="assets/tanereki-list.webp" alt="種暦の一覧と1タップ見回り画面" width="756" height="1344" />
+            </figure>
+            <figure class="phone-shot phone-shot--offset" data-lightbox="assets/tanereki-detail.webp" data-caption="種暦の詳細画面。日めくり成長ビューと発芽カーブで発芽の推移を振り返れます。">
+              <img src="assets/tanereki-detail.webp" alt="種暦の日めくり成長ビューと発芽カーブ画面" width="756" height="1344" />
+            </figure>
+          </div>
         </div>
       </div>
     </section>
 
     <section id="features" class="section section-warm">
       <div class="container">
-        <div class="section-head">
-          <p class="section-label">機能</p>
-          <h2>できること</h2>
-          <p>撮影・判別・比較・計測・環境の記録など、普段の植物管理に使う機能をまとめています。</p>
+        <div class="section-head-row">
+          <div class="section-head">
+            <p class="section-label">機能</p>
+            <h2 id="features-heading">株暦でできること</h2>
+            <p id="features-lead">撮影・判別・比較・計測・環境の記録など、普段の植物管理に使う機能をまとめています。</p>
+          </div>
+          <div class="mode-switch-compact" role="group" aria-label="表示する機能の切り替え">
+            <button class="mode-pill-btn" type="button" data-mode-pill="kabureki" aria-pressed="true">株暦</button>
+            <button class="mode-pill-btn" type="button" data-mode-pill="tanereki" aria-pressed="false">種暦</button>
+          </div>
         </div>
 
-        <div class="feature-stack">
+        <div
+          class="feature-stack mode-panel"
+          id="features-kabureki"
+          role="tabpanel"
+          aria-labelledby="mode-tab-kabureki"
+          data-mode-panel="kabureki"
+        >
           <article class="feature-card">
             <div class="feature-copy">
               <span class="feature-num">撮影と比較</span>
@@ -162,28 +250,85 @@
             </div>
           </article>
 
+          <div class="mode-switch-banner">
+            <p>種まきから発芽・鉢上げまでの実生記録は、同じアプリ内の<strong>「種暦」</strong>で管理できます。</p>
+            <button class="btn btn-primary" type="button" data-mode-jump="tanereki">種暦の機能を見る</button>
+          </div>
+        </div>
+
+        <div
+          class="feature-stack mode-panel"
+          id="features-tanereki"
+          role="tabpanel"
+          aria-labelledby="mode-tab-tanereki"
+          data-mode-panel="tanereki"
+          hidden
+        >
           <article id="tanereki" class="feature-card">
             <div class="feature-copy">
-              <span class="feature-num">実生記録・種暦</span>
-              <h3>種まきから発芽・鉢上げまで、<br />実生の毎日を「種暦」で残す。</h3>
-              <p>保有株一覧の上部タブから「種暦」に切り替えると、まいた種ごとの発芽数・発芽率・温湿度を毎日記録できます。発芽までの経過を日めくりや発芽カーブで振り返り、育った苗はそのまま鉢上げして株暦へ管理を引き継げます。</p>
+              <span class="feature-num">1タップ見回り</span>
+              <h3>毎日の見回りと発芽カウントを、<br />一覧画面から1タップで記録。</h3>
+              <p>まいた種ごとに播種日・播種数・入手先・管理方法（腰水など）を登録すると、経過日数（Day 1〜）と発芽率を自動で計算します。一覧画面の進捗バーでその日の見回り状況もひと目で分かります。</p>
               <ul class="feature-list">
-                <li>「変化なし」「+1 発芽」「写真」の1タップ見回りで、毎日の経過を手早く記録できます（重ね撮りや、過去の播種日・任意の日付での記録にも対応）</li>
-                <li>「発芽待ち」「育苗中」「鉢上げ」「おしまい」の4段階で経過を管理し、日めくり成長ビュー・発芽カーブ・共有用画像で振り返れます</li>
-                <li>育った苗を鉢上げすると、播種日や種名を引き継いで株暦へ登録され、株の詳細画面の「実生記録を見る」からいつでも種暦へ戻れます</li>
+                <li>「変化なし」「+1 発芽」「写真」の1タップ見回りで、毎日の経過を手早く記録できます</li>
+                <li>前回の写真を半透明で重ねて撮れるほか、発芽数の増減や温湿度の記録にも対応しています</li>
+                <li>過去の播種日と現在の発芽数を入れて途中から始めたり、任意の日付で記録・修正したりできます</li>
               </ul>
             </div>
-            <div class="feature-media">
+            <div class="feature-media feature-media--single">
               <figure class="shot-frame" data-lightbox="assets/tanereki-list.webp" data-caption="種暦の一覧と1タップ見回りの画面">
                 <img src="assets/tanereki-list.webp" alt="種暦の一覧と1タップ見回り画面" loading="lazy" width="756" height="1344" />
-                <figcaption>種暦の一覧と1タップ見回り</figcaption>
+                <figcaption>一覧と1タップ見回り</figcaption>
               </figure>
+            </div>
+          </article>
+
+          <article class="feature-card feature-card--reverse">
+            <div class="feature-copy">
+              <span class="feature-num">成長の振り返り</span>
+              <h3>日めくり成長ビューと発芽カーブで、<br />発芽までの推移をたどる。</h3>
+              <p>スライダーを動かすと日ごとの写真・発芽数・温湿度・メモを日めくりで振り返れます。発芽率と気温の推移をグラフで確認でき、次の播種シーズンの参考にもなります。</p>
+              <ul class="feature-list">
+                <li>発芽率・初発芽日・直近の温湿度を画面上部のカードにまとめて表示します</li>
+                <li>「発芽待ち」「育苗中」「鉢上げ」「おしまい」の4段階で経過を管理できます</li>
+                <li>日ごとの経過をまとめた共有用画像を作成できます（元写真の位置情報は含まれません）</li>
+              </ul>
+            </div>
+            <div class="feature-media feature-media--single">
               <figure class="shot-frame" data-lightbox="assets/tanereki-detail.webp" data-caption="日めくり成長ビューと発芽カーブの画面">
                 <img src="assets/tanereki-detail.webp" alt="種暦の日めくり成長ビューと発芽カーブ画面" loading="lazy" width="756" height="1344" />
                 <figcaption>日めくり成長ビューと発芽カーブ</figcaption>
               </figure>
             </div>
           </article>
+
+          <article class="feature-card">
+            <div class="feature-copy">
+              <span class="feature-num">株暦との連携</span>
+              <h3>育った苗をそのまま鉢上げして、<br />株暦へ管理を引き継ぐ。</h3>
+              <p>育った苗を鉢上げするタイミングで、種暦から株暦へそのまま登録できます。播種日や種名を引き継ぎ、「実生」タグと種暦へのリンクが自動で付きます。</p>
+              <ul class="feature-list">
+                <li>株の名前・ラベル・鉢サイズや用土のメモを入力して、そのまま新しい株として登録できます</li>
+                <li>登録した株の詳細画面にある「実生由来（種暦を見る）」から、元の種暦へいつでも戻れます</li>
+                <li>ZIPバックアップにも種暦のデータと写真がまとめて含まれます</li>
+              </ul>
+            </div>
+            <div class="feature-media">
+              <figure class="shot-frame" data-lightbox="assets/tanereki-potup.webp" data-caption="種暦から株暦へ鉢上げ登録する画面">
+                <img src="assets/tanereki-potup.webp" alt="種暦から株暦へ鉢上げするダイアログ画面" loading="lazy" width="756" height="1344" />
+                <figcaption>種暦から株暦へ鉢上げ</figcaption>
+              </figure>
+              <figure class="shot-frame" data-lightbox="assets/tanereki-origin.webp" data-caption="株の詳細画面から元の種暦へ戻れる由来リンク">
+                <img src="assets/tanereki-origin.webp" alt="株の詳細画面の実生由来リンク" loading="lazy" width="756" height="1344" />
+                <figcaption>株の詳細から元の種暦へ戻る</figcaption>
+              </figure>
+            </div>
+          </article>
+
+          <div class="mode-switch-banner">
+            <p>鉢上げした苗や保有株の撮影・計測・生育サイクル管理は、<strong>「株暦」</strong>で行えます。</p>
+            <button class="btn btn-primary" type="button" data-mode-jump="kabureki">株暦の機能を見る</button>
+          </div>
         </div>
       </div>
     </section>
@@ -255,7 +400,7 @@
             </div>
             <div class="guide-step">
               <strong>3. 育った苗を鉢上げして株暦へ登録</strong>
-              <span>鉢上げしたタイミングで株暦へ登録すると、播種日・種名・メモが引き継がれます。登録した株の画面の「実生記録を見る」から、元の種暦へいつでも戻れます。</span>
+              <span>鉢上げしたタイミングで株暦へ登録すると、播種日や種名が引き継がれます。登録した株の詳細画面にある「実生由来（種暦を見る）」から、元の種暦へいつでも戻れます。</span>
             </div>
           </div>
         </div>
@@ -374,21 +519,134 @@
 
   <script>
     (function () {
-      const tabs = Array.from(document.querySelectorAll('[role="tab"]'));
-      const panels = Array.from(document.querySelectorAll('[role="tabpanel"]'));
+      const guideTabs = Array.from(document.querySelectorAll('.guide-tabs [role="tab"]'));
+      const guidePanels = Array.from(document.querySelectorAll('.guide-panel[role="tabpanel"]'));
 
-      function activateTab(target) {
-        tabs.forEach((tab) => {
+      function activateGuideTab(target) {
+        if (!target) return;
+        guideTabs.forEach((tab) => {
           const selected = tab === target;
           tab.setAttribute("aria-selected", String(selected));
         });
-        panels.forEach((panel) => {
+        guidePanels.forEach((panel) => {
           panel.hidden = panel.id !== target.getAttribute("aria-controls");
         });
       }
 
-      tabs.forEach((tab) => {
-        tab.addEventListener("click", () => activateTab(tab));
+      guideTabs.forEach((tab) => {
+        tab.addEventListener("click", () => activateGuideTab(tab));
+      });
+
+      const modeTabs = Array.from(document.querySelectorAll("[data-mode-tab]"));
+      const modePills = Array.from(document.querySelectorAll("[data-mode-pill]"));
+      const modePanels = Array.from(document.querySelectorAll("[data-mode-panel]"));
+      const featuresHeading = document.getElementById("features-heading");
+      const featuresLead = document.getElementById("features-lead");
+
+      const modeCopy = {
+        kabureki: {
+          heading: "株暦でできること",
+          lead: "撮影・判別・比較・計測・環境の記録など、普段の植物管理に使う機能をまとめています。",
+          defaultGuideTabId: "tab-label",
+        },
+        tanereki: {
+          heading: "種暦でできること",
+          lead: "種まきからの毎日の見回り、発芽カーブの振り返り、株暦への鉢上げまで、実生管理に使う機能をまとめています。",
+          defaultGuideTabId: "tab-tanereki",
+        },
+      };
+
+      function activateMode(mode, options) {
+        const nextMode = mode === "tanereki" ? "tanereki" : "kabureki";
+        const syncGuide = !options || options.syncGuide !== false;
+        const updateUrl = !options || options.updateUrl !== false;
+
+        modeTabs.forEach((tab) => {
+          const selected = tab.getAttribute("data-mode-tab") === nextMode;
+          tab.setAttribute("aria-selected", String(selected));
+          tab.setAttribute("tabindex", selected ? "0" : "-1");
+        });
+
+        modePills.forEach((pill) => {
+          const pressed = pill.getAttribute("data-mode-pill") === nextMode;
+          pill.setAttribute("aria-pressed", String(pressed));
+        });
+
+        modePanels.forEach((panel) => {
+          panel.hidden = panel.getAttribute("data-mode-panel") !== nextMode;
+        });
+
+        if (featuresHeading && featuresLead) {
+          featuresHeading.textContent = modeCopy[nextMode].heading;
+          featuresLead.textContent = modeCopy[nextMode].lead;
+        }
+
+        if (syncGuide) {
+          const targetGuide = document.getElementById(modeCopy[nextMode].defaultGuideTabId);
+          activateGuideTab(targetGuide);
+        }
+
+        if (updateUrl && window.history && typeof window.history.replaceState === "function") {
+          const url = new URL(window.location.href);
+          url.searchParams.delete("mode");
+          if (nextMode === "tanereki") {
+            url.searchParams.set("tab", "tanereki");
+          } else {
+            url.searchParams.delete("tab");
+            if (url.hash.toLowerCase() === "#tanereki") {
+              url.hash = "";
+            }
+          }
+          window.history.replaceState(null, "", url.pathname + url.search + url.hash);
+        }
+      }
+
+      modeTabs.forEach((tab, index) => {
+        tab.addEventListener("click", () => {
+          activateMode(tab.getAttribute("data-mode-tab"));
+        });
+        tab.addEventListener("keydown", (event) => {
+          if (event.key !== "ArrowLeft" && event.key !== "ArrowRight") return;
+          event.preventDefault();
+          const dir = event.key === "ArrowRight" ? 1 : -1;
+          const nextTab = modeTabs[(index + dir + modeTabs.length) % modeTabs.length];
+          activateMode(nextTab.getAttribute("data-mode-tab"));
+          nextTab.focus();
+        });
+      });
+
+      modePills.forEach((pill) => {
+        pill.addEventListener("click", () => {
+          activateMode(pill.getAttribute("data-mode-pill"));
+        });
+      });
+
+      document.querySelectorAll("[data-mode-jump]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          activateMode(btn.getAttribute("data-mode-jump"));
+          const featuresEl = document.getElementById("features");
+          if (featuresEl) {
+            featuresEl.scrollIntoView({ behavior: "smooth", block: "start" });
+          }
+        });
+      });
+
+      function applyInitialModeFromUrl() {
+        const params = new URLSearchParams(window.location.search);
+        const tabParam = params.get("tab") || params.get("mode");
+        const hash = window.location.hash.toLowerCase();
+        if (tabParam === "tanereki" || hash === "#tanereki") {
+          activateMode("tanereki", { updateUrl: false });
+        } else {
+          activateMode("kabureki", { updateUrl: false });
+        }
+      }
+
+      applyInitialModeFromUrl();
+      window.addEventListener("hashchange", () => {
+        if (window.location.hash.toLowerCase() === "#tanereki") {
+          activateMode("tanereki", { updateUrl: false });
+        }
       });
 
       const lightbox = document.getElementById("lightbox");

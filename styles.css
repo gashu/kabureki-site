@@ -148,9 +148,204 @@ a {
   }
 }
 
+/* Mode Switcher (株暦 / 種暦) */
+.mode-bar {
+  padding: 20px 0 0;
+}
+
+.mode-bar-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.mode-switch {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+  width: min(440px, 100%);
+  padding: 5px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  box-shadow: var(--shadow-sm);
+}
+
+.mode-tab {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1px;
+  padding: 9px 16px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--muted);
+  font-family: inherit;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.mode-tab:hover:not([aria-selected="true"]),
+.mode-tab:focus-visible:not([aria-selected="true"]) {
+  color: var(--ink);
+  background: var(--forest-soft);
+}
+
+.mode-tab:focus-visible {
+  outline: 2px solid var(--forest);
+  outline-offset: 2px;
+}
+
+.mode-tab[aria-selected="true"] {
+  background: var(--forest);
+  color: #ffffff;
+  box-shadow: 0 4px 12px rgba(20, 54, 37, 0.22);
+}
+
+@media (prefers-color-scheme: dark) {
+  .mode-tab[aria-selected="true"] {
+    color: #0b1912;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.36);
+  }
+}
+
+.mode-tab-title {
+  font-family: var(--font-serif);
+  font-size: 1.02rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  line-height: 1.2;
+}
+
+.mode-tab-sub {
+  font-size: 0.72rem;
+  font-weight: 500;
+  opacity: 0.86;
+  line-height: 1.25;
+}
+
+.mode-bar-hint {
+  margin: 0;
+  font-size: 0.78rem;
+  color: var(--muted);
+}
+
+/* Compact inline mode switch inside Features section */
+.section-head-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 18px 24px;
+  margin-bottom: clamp(28px, 4vw, 44px);
+}
+
+.section-head-row .section-head {
+  margin-bottom: 0;
+}
+
+.mode-switch-compact {
+  display: inline-grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4px;
+  padding: 4px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  box-shadow: var(--shadow-sm);
+  flex-shrink: 0;
+}
+
+.mode-pill-btn {
+  padding: 7px 18px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--muted);
+  font-family: var(--font-serif);
+  font-size: 0.92rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  cursor: pointer;
+  transition: background-color 0.18s ease, color 0.18s ease;
+}
+
+.mode-pill-btn:hover:not([aria-pressed="true"]) {
+  color: var(--ink);
+  background: var(--forest-soft);
+}
+
+.mode-pill-btn:focus-visible {
+  outline: 2px solid var(--forest);
+  outline-offset: 2px;
+}
+
+.mode-pill-btn[aria-pressed="true"] {
+  background: var(--forest);
+  color: #ffffff;
+}
+
+@media (prefers-color-scheme: dark) {
+  .mode-pill-btn[aria-pressed="true"] {
+    color: #0b1912;
+  }
+}
+
+.mode-panel[hidden] {
+  display: none !important;
+}
+
+.mode-panel {
+  animation: modeFadeIn 0.24s ease;
+}
+
+@keyframes modeFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mode-panel {
+    animation: none;
+  }
+}
+
+.mode-switch-banner {
+  margin-top: clamp(24px, 4vw, 36px);
+  padding: 20px 24px;
+  border-radius: var(--radius-md);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px 20px;
+}
+
+.mode-switch-banner p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.94rem;
+}
+
+.mode-switch-banner strong {
+  color: var(--ink);
+  font-weight: 700;
+}
+
 /* Hero */
 .hero {
-  padding: clamp(44px, 7vw, 84px) 0 clamp(48px, 7vw, 88px);
+  padding: clamp(28px, 5vw, 56px) 0 clamp(48px, 7vw, 88px);
 }
 
 .hero-grid {
@@ -172,7 +367,8 @@ a {
   margin-bottom: 18px;
 }
 
-.hero h1 {
+.hero h1,
+.hero-title {
   margin: 0 0 18px;
   font-family: var(--font-serif);
   font-size: clamp(1.6rem, 3.1vw, 2.45rem);
