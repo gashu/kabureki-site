@@ -4,10 +4,10 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>株暦（Kabureki）| 植物を個体ごとに記録・管理するAndroidアプリ</title>
-  <meta name="description" content="育成している植物を一株ずつ写真で記録するAndroidアプリです。前回の写真を重ねて撮れるカメラ、ラベルやQRコードでの株の判別、写真からの寸法計測、生育サイクルと温湿度の管理まで端末内で完結します。無料・広告なし・アカウント登録不要。" />
+  <meta name="description" content="育成している植物を一株ずつ写真で記録するAndroidアプリです。前回の写真を重ねて撮れるカメラ、ラベルやQRコードでの株の判別、写真からの寸法計測、生育サイクルと温湿度の管理、種まきから発芽・鉢上げを記録する「種暦」まで端末内で完結します。無料・広告なし・アカウント登録不要。" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="株暦（Kabureki）| 植物を個体ごとに記録・管理するAndroidアプリ" />
-  <meta property="og:description" content="育成している植物を一株ずつ写真で記録するAndroidアプリ。前回の写真を重ねて撮れるカメラ、ラベル判別、寸法計測、生育サイクル、SwitchBotの温湿度記録まで端末内で完結します。" />
+  <meta property="og:description" content="育成している植物を一株ずつ写真で記録するAndroidアプリ。前回の写真を重ねて撮れるカメラ、ラベル判別、寸法計測、生育サイクル、SwitchBotの温湿度記録、実生記録「種暦」まで端末内で完結します。" />
   <meta property="og:image" content="https://gashu.github.io/kabureki-site/assets/og-image.png" />
   <meta property="og:url" content="https://gashu.github.io/kabureki-site/" />
   <meta name="twitter:card" content="summary_large_image" />
@@ -44,7 +44,7 @@
           <span class="hero-kicker">Androidアプリ</span>
           <h1>植物を個体ごとに<br />記録・管理</h1>
           <p class="hero-lead">
-            ラベルやQRコードで株を判別し、写真の重ね撮り・比較、寸法計測、生育サイクルや温湿度の記録までまとめて行えます。
+            ラベルやQRコードで株を判別し、写真の重ね撮り・比較、寸法計測、生育サイクルや温湿度の記録、種まきからの実生記録（種暦）までまとめて行えます。
           </p>
           <ul class="hero-points">
             <li>端末内で完結（オフライン対応）</li>
@@ -161,6 +161,29 @@
               </figure>
             </div>
           </article>
+
+          <article id="tanereki" class="feature-card">
+            <div class="feature-copy">
+              <span class="feature-num">実生記録・種暦</span>
+              <h3>種まきから発芽・鉢上げまで、<br />実生の毎日を「種暦」で残す。</h3>
+              <p>保有株一覧の上部タブから「種暦」に切り替えると、まいた種ごとの発芽数・発芽率・温湿度を毎日記録できます。発芽までの経過を日めくりや発芽カーブで振り返り、育った苗はそのまま鉢上げして株暦へ管理を引き継げます。</p>
+              <ul class="feature-list">
+                <li>「変化なし」「+1 発芽」「写真」の1タップ見回りで、毎日の経過を手早く記録できます（重ね撮りや、過去の播種日・任意の日付での記録にも対応）</li>
+                <li>「発芽待ち」「育苗中」「鉢上げ」「おしまい」の4段階で経過を管理し、日めくり成長ビュー・発芽カーブ・共有用画像で振り返れます</li>
+                <li>育った苗を鉢上げすると、播種日や種名を引き継いで株暦へ登録され、株の詳細画面の「実生記録を見る」からいつでも種暦へ戻れます</li>
+              </ul>
+            </div>
+            <div class="feature-media">
+              <figure class="shot-frame" data-lightbox="assets/tanereki-list.webp" data-caption="種暦の一覧と1タップ見回りの画面">
+                <img src="assets/tanereki-list.webp" alt="種暦の一覧と1タップ見回り画面" loading="lazy" width="756" height="1344" />
+                <figcaption>種暦の一覧と1タップ見回り</figcaption>
+              </figure>
+              <figure class="shot-frame" data-lightbox="assets/tanereki-detail.webp" data-caption="日めくり成長ビューと発芽カーブの画面">
+                <img src="assets/tanereki-detail.webp" alt="種暦の日めくり成長ビューと発芽カーブ画面" loading="lazy" width="756" height="1344" />
+                <figcaption>日めくり成長ビューと発芽カーブ</figcaption>
+              </figure>
+            </div>
+          </article>
         </div>
       </div>
     </section>
@@ -170,12 +193,13 @@
         <div class="section-head">
           <p class="section-label">ガイド</p>
           <h2>主な使い方</h2>
-          <p>ラベルの印刷やSwitchBot連携、バックアップの手順をまとめています。</p>
+          <p>ラベルの印刷やSwitchBot連携、種暦の記録、バックアップの手順をまとめています。</p>
         </div>
 
         <div class="guide-tabs" role="tablist" aria-label="使い方の切り替え">
           <button class="tab-btn" type="button" role="tab" id="tab-label" aria-controls="panel-label" aria-selected="true">ラベルとQRコード付きタグ</button>
           <button class="tab-btn" type="button" role="tab" id="tab-env" aria-controls="panel-env" aria-selected="false">SwitchBotと照度</button>
+          <button class="tab-btn" type="button" role="tab" id="tab-tanereki" aria-controls="panel-tanereki" aria-selected="false">種暦（実生記録）</button>
           <button class="tab-btn" type="button" role="tab" id="tab-backup" aria-controls="panel-backup" aria-selected="false">バックアップとGoogleドライブ</button>
         </div>
 
@@ -213,6 +237,25 @@
             <div class="guide-step">
               <strong>定期記録と屋外の天気</strong>
               <span>設定をオンにすると近くのSwitchBotから約60分おきに温湿度を自動記録できます（初期設定はオフ）。屋外の天気も設定をオンにしたときだけ取得します。</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="guide-panel" role="tabpanel" id="panel-tanereki" aria-labelledby="tab-tanereki" hidden>
+          <h3>種暦（実生記録）の使い方</h3>
+          <p>保有株一覧の上部タブで「株暦」と「種暦」を切り替えられます。種まきから発芽・鉢上げまでの流れを1つのアプリで管理できます。</p>
+          <div class="guide-grid">
+            <div class="guide-step">
+              <strong>1. まいた種を登録（過去の播種にも対応）</strong>
+              <span>播種日・播種数・入手先・管理方法（腰水など）を登録します。過去の播種日と現在の発芽数を入れて途中から始めることもでき、経過日数（Day 1〜）は自動で計算されます。</span>
+            </div>
+            <div class="guide-step">
+              <strong>2. 毎日の見回りと写真・温湿度の記録</strong>
+              <span>「変化なし」「+1 発芽」「写真」から1タップで記録でき、温湿度もあわせて残せます。前回の写真を重ねて撮れるほか、発芽数の増減や任意の日付の記録・修正にも対応しています。</span>
+            </div>
+            <div class="guide-step">
+              <strong>3. 育った苗を鉢上げして株暦へ登録</strong>
+              <span>鉢上げしたタイミングで株暦へ登録すると、播種日・種名・メモが引き継がれます。登録した株の画面の「実生記録を見る」から、元の種暦へいつでも戻れます。</span>
             </div>
           </div>
         </div>
@@ -294,6 +337,10 @@
           <details class="faq-item">
             <summary>休眠期や冬越しの水やり管理にも使えますか？</summary>
             <p>はい。株ごとの12か月の生育サイクル（生育・休眠・開花）とあわせて、水やり・断水・落葉・室内取り込みなどの出来事や温湿度を記録して振り返れます。</p>
+          </details>
+          <details class="faq-item">
+            <summary>種まき（実生）の記録も株暦と同じアプリで管理できますか？</summary>
+            <p>はい。アプリ内の「種暦」タブで、種まきから発芽・育苗までの経過を毎日記録できます。育った苗を鉢上げすると、播種日や種名を引き継いで株暦へ登録でき、ZIPバックアップにも種暦のデータと写真がまとめて含まれます。</p>
           </details>
           <details class="faq-item">
             <summary>iOS（iPhone）版はありますか？</summary>
