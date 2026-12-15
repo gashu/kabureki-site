@@ -4,10 +4,10 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>株暦（Kabureki）| 植物を個体ごとに記録・管理するAndroidアプリ</title>
-  <meta name="description" content="育成している植物を一株ずつ写真で記録するAndroidアプリです。前回の写真を重ねて撮れるカメラ、ラベルやQRコードでの株の判別、写真からのサイズ計測、生育サイクルと温湿度の管理、種まきから発芽・鉢上げを記録する「種暦」まで端末内で完結します。無料・広告なし・アカウント登録不要。" />
+  <meta name="description" content="育成している植物を一株ずつ写真で記録するAndroidアプリです。QRコードを基準にしたサイズ計測、成長記録の引き継ぎ・共有用QRタグ作成、前回の写真を重ねて撮れるカメラ、ラベル判別、生育サイクルと温湿度の管理、種まきから発芽・鉢上げを記録する「種暦」まで端末内で完結します。基本機能は無料・広告なし・アカウント登録不要。" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="株暦（Kabureki）| 植物を個体ごとに記録・管理するAndroidアプリ" />
-  <meta property="og:description" content="育成している植物を一株ずつ写真で記録するAndroidアプリ。前回の写真を重ねて撮れるカメラ、ラベル判別、サイズ計測、生育サイクル、SwitchBotの温湿度記録、実生記録「種暦」まで端末内で完結します。" />
+  <meta property="og:description" content="育成している植物を一株ずつ写真で記録するAndroidアプリ。QRコードを基準にしたサイズ計測、成長記録の引き継ぎ・共有用QRタグ作成、写真の重ね撮り、SwitchBotの温湿度記録、実生記録「種暦」まで端末内で完結します。" />
   <meta property="og:image" content="https://gashu.github.io/kabureki-site/assets/og-image.png" />
   <meta property="og:url" content="https://gashu.github.io/kabureki-site/" />
   <meta name="twitter:card" content="summary_large_image" />
@@ -45,12 +45,12 @@
           <span class="hero-kicker">Androidアプリ</span>
           <h1>植物を個体ごとに<br />記録・管理</h1>
           <p class="hero-lead">
-            ラベルやQRコードで株を判別し、写真の重ね撮り・比較、サイズ計測、生育サイクルや温湿度の記録、種まきからの実生記録（種暦）までまとめて行えます。
+            QRコード付きタグを基準にしたサイズ計測、写真の重ね撮り・比較、実生記録（種暦）、育てた株の成長記録の引き継ぎまでまとめて行えます。
           </p>
           <ul class="hero-points">
-            <li>端末内で完結（オフライン対応）</li>
-            <li>無料・広告なし・アカウント登録不要</li>
-            <li>ZIPバックアップ・Googleドライブ保存</li>
+            <li>QRコードを基準に写真からサイズ目安を計測</li>
+            <li>育てた株の成長記録を次の人へ引き継ぎ可能</li>
+            <li>端末内で完結・基本無料・広告なし・登録不要</li>
           </ul>
           <div class="hero-actions">
             <a class="btn btn-primary" href="#features">できることを見る</a>
@@ -92,7 +92,7 @@
         <div class="section-head">
           <p class="section-label">機能</p>
           <h2 id="features-heading">株暦でできること</h2>
-          <p id="features-lead">撮影・判別・比較・計測・環境の記録など、普段の植物管理に使う機能をまとめています。</p>
+          <p id="features-lead">QRコードを基準にしたサイズ計測や記録の引き継ぎをはじめ、撮影・判別・比較・環境の記録など普段の植物管理に使う機能をまとめています。</p>
         </div>
 
         <div class="mode-bar">
@@ -136,6 +136,52 @@
         >
           <article class="feature-card">
             <div class="feature-copy">
+              <span class="feature-num">タグと計測</span>
+              <h3>QRコード付きタグを印刷して、QRコードを基準にサイズを測る。</h3>
+              <p>選んだ株のQRコード付きタグをA4用紙に並べて印刷可能なPDFとして出力します。一辺が10mm以上のQRコードが平らな面にあれば、自動で基準として認識し、高さ・幹径・幅の目安を測れます。</p>
+              <ul class="feature-list">
+                <li>「挿しラベル」「QR＋1行名前」「QRコードのみ」の3つの形から選べます（シート下にサイズ確認用の100mm定規付き）</li>
+                <li>QRコードがない写真でも、鉢の直径・100円玉・10円玉・自分で入力した長さを基準に計測できます</li>
+                <li>タグのQRコードをカメラアプリで読み取ると、株暦でその株の画面が開きます</li>
+              </ul>
+            </div>
+            <div class="feature-media">
+              <figure class="shot-frame" data-lightbox="assets/tags.webp" data-caption="QRコード付きタグの作成画面">
+                <img src="assets/tags.webp" alt="QRコード付きタグ作成画面" loading="lazy" width="720" height="1600" />
+                <figcaption>QRコード付きタグを作成</figcaption>
+              </figure>
+              <figure class="shot-frame" data-lightbox="assets/measure-cal.webp" data-caption="QRコードを基準にしてサイズを測る画面">
+                <img src="assets/measure-cal.webp" alt="QRコードを基準にしたサイズ計測画面" loading="lazy" width="720" height="1600" />
+                <figcaption>QRコードを基準にサイズを測る</figcaption>
+              </figure>
+            </div>
+          </article>
+
+          <article id="transfer" class="feature-card feature-card--reverse">
+            <div class="feature-copy">
+              <span class="feature-num">記録の引き継ぎ・共有</span>
+              <h3>育てた株の成長記録を、<br />そのまま次の人へ引き継ぐ。</h3>
+              <p>1株分の写真・成長記録・植え替え履歴・種暦（実生）の記録を、1つのZIPファイルにまとめて渡せます。株を譲るときや交換会、小規模な販売で「育ててきた履歴」を添える用途にも使えます。</p>
+              <ul class="feature-list">
+                <li>引き継ぎ元（園芸名・SNS名など）を記載でき、購入価格・メモ・元の入手先を含めるかどうか選べます（共有前に個人情報が含まれないか確認のうえご利用ください）</li>
+                <li>共有用のQRコード付きタグを印刷して添えれば、受け取った人がスマホで読み取るだけで品種名や育成メモをまとめた「植物カード」を確認でき、その株の情報を株暦へ取り込めます</li>
+                <li>共有用のQRコード付きタグも一辺が10mm以上なら、そのままサイズ計測の基準として使えます</li>
+              </ul>
+            </div>
+            <div class="feature-media">
+              <figure class="shot-frame" data-lightbox="assets/transfer-dialog.webp" data-caption="1株分の写真・成長記録・種暦をZIPファイルで引き継ぐ画面（画面内の名称はサンプル）">
+                <img src="assets/transfer-dialog.webp" alt="成長記録を引き継ぐ画面" loading="lazy" width="720" height="1600" />
+                <figcaption>成長記録をZIPで引き継ぐ</figcaption>
+              </figure>
+              <figure class="shot-frame" data-lightbox="assets/share-card.webp" data-caption="共有用QRコード付きタグから開く植物カード（画面内の名称はサンプル）">
+                <img src="assets/share-card.webp" alt="共有用QRコード付きタグから開く植物カード画面" loading="lazy" width="720" height="1600" />
+                <figcaption>共有用QRコード付きタグから植物カードを開く</figcaption>
+              </figure>
+            </div>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-copy">
               <span class="feature-num">撮影と比較</span>
               <h3>前回の写真を重ねて撮り、<br />日付ごとの変化を見比べる。</h3>
               <p>株の詳細画面からカメラを開くと、直前の写真が撮影画面に半透明で重なります。前回と同じ角度や位置に合わせられるため、成長の変化を比べやすくなります。</p>
@@ -177,29 +223,6 @@
           </article>
 
           <article class="feature-card">
-            <div class="feature-copy">
-              <span class="feature-num">タグと計測</span>
-              <h3>QRコード付きタグを印刷して、QRコードを基準にサイズを測る。</h3>
-              <p>選んだ株のQRコード付きタグをA4用紙に並べて印刷可能なPDFとして出力します。一辺が10mm以上のQRコードが平らな面にあれば、自動で基準として認識し、高さ・幹径・幅の目安を測れます。</p>
-              <ul class="feature-list">
-                <li>「挿しラベル」「QR＋1行名前」「QRコードのみ」の3つの形から選べます（シート下にサイズ確認用の100mm定規付き）</li>
-                <li>QRコードがない写真でも、鉢の直径・100円玉・10円玉・自分で入力した長さを基準に計測できます</li>
-                <li>タグのQRコードをカメラアプリで読み取ると、株暦でその株の画面が開きます</li>
-              </ul>
-            </div>
-            <div class="feature-media">
-              <figure class="shot-frame" data-lightbox="assets/tags.webp" data-caption="QRコード付きタグの作成画面">
-                <img src="assets/tags.webp" alt="QRコード付きタグ作成画面" loading="lazy" width="720" height="1600" />
-                <figcaption>QRコード付きタグを作成</figcaption>
-              </figure>
-              <figure class="shot-frame" data-lightbox="assets/measure-cal.webp" data-caption="QRコードを基準にしてサイズを測る画面">
-                <img src="assets/measure-cal.webp" alt="QRコードを基準にしたサイズ計測画面" loading="lazy" width="720" height="1600" />
-                <figcaption>QRコードを基準にサイズを測る</figcaption>
-              </figure>
-            </div>
-          </article>
-
-          <article class="feature-card feature-card--reverse">
             <div class="feature-copy">
               <span class="feature-num">生育サイクルと環境</span>
               <h3>12か月の生育サイクルと成長チャート。<br />温湿度や照度も一緒に残す。</h3>
@@ -379,7 +402,7 @@
           <div class="guide-grid">
             <div class="guide-step">
               <strong>ZIPでの書き出し・読み込み</strong>
-              <span>株の情報や記録・写真をまとめて1つのZIPファイルに書き出せます。「置き換え」で復元すれば印刷済みのQRコード付きタグもそのまま使えます。</span>
+              <span>株の情報や記録・写真をまとめて1つのZIPファイルに書き出せます。「置き換え」で復元すれば印刷済みのQRコード付きタグもそのまま使えます。他の人から受け取った1株分の引き継ぎZIPも「ZIPから追加読み込み」で取り込めます。</span>
             </div>
             <div class="guide-step">
               <strong>Googleドライブへの写真原本の保存</strong>
@@ -416,8 +439,8 @@
             <p>共有にはAndroidの標準共有機能のみを使います。共有用画像は新しく作り直すため元写真の位置情報は含まれません。</p>
           </div>
           <div class="spec-card">
-            <h3>無料・広告なし</h3>
-            <p>課金や広告はありません。利用者の行動を追跡する仕組みも入れていません。</p>
+            <h3>基本機能は無料・広告なし</h3>
+            <p>普段の記録や管理に使う基本機能は無料・広告なしで利用できます。利用者の行動を追跡する仕組みも入れていません。</p>
           </div>
         </div>
       </div>
@@ -434,6 +457,10 @@
           <details class="faq-item">
             <summary>オフラインやアカウント登録なしでも使えますか？</summary>
             <p>はい。アカウント登録は不要で、撮影・判別・比較・計測・生育サイクル・ZIPバックアップまでオフラインで使えます。</p>
+          </details>
+          <details class="faq-item">
+            <summary>育てた株の成長記録を他の人に引き継ぐことはできますか？</summary>
+            <p>はい。株の詳細画面（「ツール」タブ）にある「記録を引き継ぐ」から、1株分の写真・成長記録・植え替え履歴・種暦の記録を1つのZIPファイルにまとめて渡せます。購入価格・メモ・元の入手先を含めるかどうか選べます。また、共有用のQRコード付きタグを印刷して添えれば、受け取った人がスマホで読み取るだけで品種名や育成メモをまとめた「植物カード」を確認でき、その株の情報を株暦へ取り込めます。</p>
           </details>
           <details class="faq-item">
             <summary>写真が増えて端末の容量が足りなくなりませんか？</summary>
@@ -513,7 +540,7 @@
       const modeCopy = {
         kabureki: {
           heading: "株暦でできること",
-          lead: "撮影・判別・比較・計測・環境の記録など、普段の植物管理に使う機能をまとめています。",
+          lead: "QRコードを基準にしたサイズ計測や記録の引き継ぎをはじめ、撮影・判別・比較・環境の記録など普段の植物管理に使う機能をまとめています。",
           defaultGuideTabId: "tab-label",
         },
         tanereki: {

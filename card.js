@@ -37,10 +37,11 @@
       throw new Error("UNSUPPORTED_BROWSER");
     }
     const stream = new DecompressionStream("deflate-raw");
+    const readPromise = new Response(stream.readable).arrayBuffer();
     const writer = stream.writable.getWriter();
     await writer.write(bytes);
     await writer.close();
-    const buffer = await new Response(stream.readable).arrayBuffer();
+    const buffer = await readPromise;
     return new Uint8Array(buffer);
   }
 
