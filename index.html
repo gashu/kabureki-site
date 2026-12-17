@@ -3,11 +3,11 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>株暦（Kabureki）| 植物を個体ごとに記録・管理するAndroidアプリ</title>
-  <meta name="description" content="育成している植物を一株ずつ写真で記録するAndroidアプリです。QRコードを基準にしたサイズ計測、成長記録の引き継ぎ・共有用QRタグ作成、前回の写真を重ねて撮れるカメラ、ラベル判別、生育サイクルと温湿度の管理、種まきから発芽・鉢上げを記録する「種暦」まで端末内で完結します。基本機能は無料・広告なし・アカウント登録不要。" />
+  <title>株暦（Kabureki）| 植物を個体ごとに記録・管理するAndroid・iPhoneアプリ</title>
+  <meta name="description" content="育成している植物を一株ずつ写真で記録するAndroid・iPhoneアプリです。QRコードを基準にしたサイズ計測、成長記録の引き継ぎ・共有用QRコード付きタグ作成、前回の写真を重ねて撮れるカメラ、ラベル判別、生育サイクルと温湿度の管理、種まきから発芽・鉢上げを記録する「種暦」まで端末内で完結します。基本機能は無料・広告なし・アカウント登録不要。" />
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="株暦（Kabureki）| 植物を個体ごとに記録・管理するAndroidアプリ" />
-  <meta property="og:description" content="育成している植物を一株ずつ写真で記録するAndroidアプリ。QRコードを基準にしたサイズ計測、成長記録の引き継ぎ・共有用QRタグ作成、写真の重ね撮り、SwitchBotの温湿度記録、実生記録「種暦」まで端末内で完結します。" />
+  <meta property="og:title" content="株暦（Kabureki）| 植物を個体ごとに記録・管理するAndroid・iPhoneアプリ" />
+  <meta property="og:description" content="育成している植物を一株ずつ写真で記録するAndroid・iPhoneアプリ。QRコードを基準にしたサイズ計測、成長記録の引き継ぎ・共有用QRコード付きタグ作成、写真の重ね撮り、実生記録「種暦」まで端末内で完結します（一部機能はiOS版で順次対応）。" />
   <meta property="og:image" content="https://gashu.github.io/kabureki-site/assets/og-image.png" />
   <meta property="og:url" content="https://gashu.github.io/kabureki-site/" />
   <meta name="twitter:card" content="summary_large_image" />
@@ -15,7 +15,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=20261210-2" />
+  <link rel="stylesheet" href="styles.css?v=20261217-1" />
   <style>[hidden]{display:none!important;}</style>
 </head>
 <body>
@@ -29,6 +29,7 @@
         </span>
       </a>
       <nav class="nav-links" aria-label="ページ内ナビゲーション">
+        <a href="#testers">テスト参加</a>
         <a href="#features">できること</a>
         <a href="#guides">使い方</a>
         <a href="#privacy" class="nav-hide-mobile">プライバシー</a>
@@ -42,7 +43,7 @@
     <section class="hero">
       <div class="container hero-grid">
         <div>
-          <span class="hero-kicker">Androidアプリ</span>
+          <span class="hero-kicker">Android・iPhoneアプリ</span>
           <h1>植物を個体ごとに<br />記録・管理</h1>
           <p class="hero-lead">
             QRコード付きタグを基準にしたサイズ計測、写真の重ね撮り・比較、実生記録（種暦）、育てた株の成長記録の引き継ぎを1つのアプリで行えます。
@@ -53,10 +54,10 @@
             <li>端末内で完結・基本無料・広告なし・登録不要</li>
           </ul>
           <div class="hero-actions">
-            <a class="btn btn-primary" href="#features">できることを見る</a>
-            <a class="btn" href="#guides">使い方を見る</a>
+            <a class="btn btn-primary" href="#testers">先行テストに参加する</a>
+            <a class="btn" href="#features">できることを見る</a>
           </div>
-          <p class="hero-note">Android 8.0以降対応 / Google Play クローズドテスト中（<a href="#testers">テスター募集中</a>）</p>
+          <p class="hero-note">iPhone（iOS 17以降・TestFlight先行テスト公開中） / Android（8.0以降・Google Play クローズドテスト中）</p>
         </div>
 
         <div class="hero-visual">
@@ -74,16 +75,39 @@
       <div class="container">
         <div class="section-head">
           <p class="section-label">テスター募集</p>
-          <h2>クローズドテスト中・テスター募集中</h2>
-          <p>株暦は現在、Google Play公開前のクローズドテスト中です。14日間入れたまま時々試していただけるAndroidの方を募集しています。参加は1分ほどで完了します。</p>
+          <h2>Android・iPhone 先行テスト公開中</h2>
+          <p>株暦は現在、正式公開前の先行テスト中です。iPhone版・Android版ともに無料でお試しいただけます。</p>
         </div>
-        <ol>
-          <li><a href="https://groups.google.com/g/kabureki-testers">テスト用グループに参加</a></li>
-          <li><a href="https://play.google.com/apps/testing/io.github.gashu.kabureki">テスター登録（「テスターになる」をタップ）</a></li>
-          <li><a href="https://play.google.com/store/apps/details?id=io.github.gashu.kabureki">Google Playからインストール</a></li>
-        </ol>
-        <p>※①〜③は同じGoogleアカウントで、順番にお進めください。③は①②の後でないと表示されません。②で進めない場合は、少し待ってからもう一度お試しください。</p>
-        <p>使ってみて気づいた点があれば、ページ下部の「お問い合わせ・不具合報告（X）」からお寄せください。</p>
+
+        <div class="tester-grid">
+          <article class="tester-card">
+            <span class="tester-badge">iPhone（iOS 17以降）</span>
+            <h3>TestFlight 先行テストに参加</h3>
+            <p>App StoreからApple公式の「TestFlight」アプリ（無料）を入れたうえで、下のボタンからそのままインストールできます。</p>
+            <ol>
+              <li>App Storeで「TestFlight」をインストール</li>
+              <li>下のボタンからテストに参加して「株暦」をインストール</li>
+            </ol>
+            <div class="tester-cta">
+              <a class="btn btn-primary" href="https://testflight.apple.com/join/s6VKAhaB" target="_blank" rel="noopener noreferrer">iPhone版 TestFlightに参加する</a>
+            </div>
+            <p class="tester-note">※先行テスト版では、株暦・種暦の記録、前回写真の重ね撮り、QRコード基準のサイズ計測、QRコード付きタグのA4実寸PDF作成、植え替え・成長チャート、Android版とのZIP引き継ぎなどに対応しています（SwitchBot連携・Googleドライブ保存など一部機能は順次対応予定です）。</p>
+          </article>
+
+          <article class="tester-card">
+            <span class="tester-badge">Android（8.0以降）</span>
+            <h3>Google Play クローズドテストに参加</h3>
+            <p>14日間アプリを入れたまま時々試していただけるAndroid端末をお使いの方を募集しています。参加は1分ほどで完了します。</p>
+            <ol>
+              <li><a href="https://groups.google.com/g/kabureki-testers" target="_blank" rel="noopener noreferrer">テスト用グループに参加</a></li>
+              <li><a href="https://play.google.com/apps/testing/io.github.gashu.kabureki" target="_blank" rel="noopener noreferrer">テスター登録（「テスターになる」をタップ）</a></li>
+              <li><a href="https://play.google.com/store/apps/details?id=io.github.gashu.kabureki" target="_blank" rel="noopener noreferrer">Google Playからインストール</a></li>
+            </ol>
+            <p class="tester-note">※1〜3は同じGoogleアカウントで順番にお進めください。3は1・2の後でないと表示されません。2で進めない場合は、少し待ってからもう一度お試しください。</p>
+          </article>
+        </div>
+
+        <p class="tester-feedback">使ってみて気づいた点があれば、ページ下部の「お問い合わせ・不具合報告（X）」からお寄せください。</p>
       </div>
     </section>
 
@@ -436,7 +460,7 @@
           </div>
           <div class="spec-card">
             <h3>SNS連携なし・位置情報を除去</h3>
-            <p>共有にはAndroidの標準共有機能のみを使います。共有用画像は新しく作り直すため元写真の位置情報は含まれません。</p>
+            <p>共有には端末の標準共有機能のみを使います。共有用画像は新しく作り直すため元写真の位置情報は含まれません。</p>
           </div>
           <div class="spec-card">
             <h3>基本機能は無料・広告なし</h3>
@@ -484,7 +508,7 @@
           </details>
           <details class="faq-item">
             <summary>iOS（iPhone）版はありますか？</summary>
-            <p>現在はAndroid専用（Android 8.0以降）です。ご要望やお問い合わせはページ下部の「お問い合わせ・不具合報告（X）」からお寄せください。</p>
+            <p>はい。iOS 17以降向けの先行テスト版をTestFlightで公開しています。<a href="#testers">テスター募集</a>のリンクから無料でお試しいただけます。Android版とのZIP引き継ぎや同じQRコード付きタグの読み取りにも対応しています（SwitchBot連携・Googleドライブ保存など一部機能は順次対応予定です）。</p>
           </details>
         </div>
       </div>
@@ -495,7 +519,7 @@
     <div class="container footer-inner">
       <div>
         © 2026 株暦（Kabureki）<br />
-        <small>QRコードは株式会社デンソーウェーブの登録商標です。SwitchBotはWONDERLABS, INC.の商標または登録商標です（本アプリはSwitchBotの公式アプリではありません）。Android、Google Play、Googleドライブ、GoogleはGoogle LLCの商標です。XはX Corp.の商標または登録商標です。その他記載の会社名・製品名・サービス名は各社の商標または登録商標です。</small>
+        <small>QRコードは株式会社デンソーウェーブの登録商標です。SwitchBotはWONDERLABS, INC.の商標または登録商標です（本アプリはSwitchBotの公式アプリではありません）。Android、Google Play、Googleドライブ、GoogleはGoogle LLCの商標です。Apple、iPhone、iPad、App Store、TestFlightは米国およびその他の国で登録されたApple Inc.の商標です（iPhoneの商標は、アイホン株式会社のライセンスにもとづき使用されています）。iOSは米国およびその他の国におけるCiscoの商標または登録商標であり、ライセンスに基づき使用されています。XはX Corp.の商標または登録商標です。その他記載の会社名・製品名・サービス名は各社の商標または登録商標です。</small>
       </div>
       <div class="footer-links">
         <a href="privacy-policy.html">プライバシーポリシー</a>
